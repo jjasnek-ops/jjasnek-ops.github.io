@@ -1,0 +1,459 @@
+{
+  "schema_version": 1,
+  "title": "Open Game Guides & Patch Directory",
+  "url": "https://jjasnek-ops.github.io/",
+  "updated": "2026-12-11",
+  "featured_hub": {
+    "name": "PatchManual",
+    "url": "https://www.patchmanual.com/",
+    "description": "Practical Roblox, Steam and indie game guides, code checks and update explainers."
+  },
+  "entries": [
+    {
+      "name": "Blox Fruits",
+      "description": "Practical Blox Fruits guides for choosing a grinding fruit, planning quests, and checking official code channels.",
+      "updated": "2026-12-11",
+      "category": "Roblox Guides",
+      "publisher": "PatchManual",
+      "url": "https://www.patchmanual.com/games/blox-fruits/",
+      "links": [
+        {
+          "label": "Game guides",
+          "url": "https://www.patchmanual.com/games/blox-fruits/"
+        },
+        {
+          "label": "Code checks",
+          "url": "https://www.patchmanual.com/games/blox-fruits/codes/"
+        },
+        {
+          "label": "Start here",
+          "url": "https://www.patchmanual.com/games/blox-fruits/overview/"
+        }
+      ]
+    },
+    {
+      "name": "Dress To Impress",
+      "description": "Build readable runway outfits with layering advice, code verification, and a careful guide to updates and quests.",
+      "updated": "2026-12-11",
+      "category": "Roblox Guides",
+      "publisher": "PatchManual",
+      "url": "https://www.patchmanual.com/games/dress-to-impress/",
+      "links": [
+        {
+          "label": "Game guides",
+          "url": "https://www.patchmanual.com/games/dress-to-impress/"
+        },
+        {
+          "label": "Code checks",
+          "url": "https://www.patchmanual.com/games/dress-to-impress/codes/"
+        },
+        {
+          "label": "Start here",
+          "url": "https://www.patchmanual.com/games/dress-to-impress/overview/"
+        }
+      ]
+    },
+    {
+      "name": "Fisch",
+      "description": "Learn the fishing loop, compare useful progression rods, and build a repeatable money routine in Fisch.",
+      "updated": "2026-12-11",
+      "category": "Roblox Guides",
+      "publisher": "PatchManual",
+      "url": "https://www.patchmanual.com/games/fisch/",
+      "links": [
+        {
+          "label": "Game guides",
+          "url": "https://www.patchmanual.com/games/fisch/"
+        },
+        {
+          "label": "Code checks",
+          "url": "https://www.patchmanual.com/games/fisch/codes/"
+        },
+        {
+          "label": "Start here",
+          "url": "https://www.patchmanual.com/games/fisch/overview/"
+        }
+      ]
+    },
+    {
+      "name": "Grow a Garden",
+      "description": "Build a dependable Roblox garden with beginner guidance, honest code checks, crop and mutation advice, and repeatable Sheckle routines.",
+      "updated": "2026-12-11",
+      "category": "Roblox Guides",
+      "publisher": "PatchManual",
+      "url": "https://www.patchmanual.com/games/grow-a-garden/",
+      "links": [
+        {
+          "label": "Game guides",
+          "url": "https://www.patchmanual.com/games/grow-a-garden/"
+        },
+        {
+          "label": "Code checks",
+          "url": "https://www.patchmanual.com/games/grow-a-garden/codes/"
+        },
+        {
+          "label": "Start here",
+          "url": "https://www.patchmanual.com/games/grow-a-garden/overview/"
+        }
+      ]
+    },
+    {
+      "name": "R.E.P.O.",
+      "description": "Protect valuables, respond to monsters, choose useful upgrades and coordinate co-op extractions in semiwork’s physics horror game.",
+      "updated": "2026-12-11",
+      "category": "PC / Indie Guides",
+      "publisher": "PatchManual",
+      "url": "https://www.patchmanual.com/games/repo-game/",
+      "links": [
+        {
+          "label": "Game guides",
+          "url": "https://www.patchmanual.com/games/repo-game/"
+        },
+        {
+          "label": "Start here",
+          "url": "https://www.patchmanual.com/games/repo-game/overview/"
+        }
+      ]
+    },
+    {
+      "name": "Schedule I",
+      "description": "Plan in-game progression, compare ordered mixing tests, and connect employees and logistics in the Hyland Point management sim.",
+      "updated": "2026-12-11",
+      "category": "PC / Indie Guides",
+      "publisher": "PatchManual",
+      "url": "https://www.patchmanual.com/games/schedule-1/",
+      "links": [
+        {
+          "label": "Game guides",
+          "url": "https://www.patchmanual.com/games/schedule-1/"
+        },
+        {
+          "label": "Start here",
+          "url": "https://www.patchmanual.com/games/schedule-1/overview/"
+        }
+      ]
+    },
+    {
+      "name": "AetherCycle",
+      "description": "Explore AetherCycle with guides to first-person combat, character progression, loot, online co-op, Steam and Early Access.",
+      "updated": "2026-12-06",
+      "category": "PC / Indie Guides",
+      "publisher": "Independent guide",
+      "url": "https://www.aethercycleguides.wiki/",
+      "links": [
+        {
+          "label": "Visit guide hub",
+          "url": "https://www.aethercycleguides.wiki/"
+        },
+        {
+          "label": "Getting started",
+          "url": "https://www.aethercycleguides.wiki/guide/"
+        },
+        {
+          "label": "Platforms & access",
+          "url": "https://www.aethercycleguides.wiki/platform/"
+        },
+        {
+          "label": "Release information",
+          "url": "https://www.aethercycleguides.wiki/release/"
+        }
+      ]
+    },
+    {
+      "name": "Anime Pixel Legends",
+      "description": "Explore the Anime Pixel Legends Wiki: best teams, team builder, builds, tier list, beginner guide, code checks and Discord links for Update 3.",
+      "updated": "2026-12-02",
+      "category": "Roblox Guides",
+      "publisher": "Independent guide",
+      "url": "https://www.animepixellegendsguides.wiki/",
+      "links": [
+        {
+          "label": "Visit guide hub",
+          "url": "https://www.animepixellegendsguides.wiki/"
+        },
+        {
+          "label": "Getting started",
+          "url": "https://www.animepixellegendsguides.wiki/guide/"
+        },
+        {
+          "label": "Code checks",
+          "url": "https://www.animepixellegendsguides.wiki/codes/"
+        }
+      ]
+    },
+    {
+      "name": "ANIMEMON",
+      "description": "ANIMEMON Roblox Wiki and guide to codes, Route 1 and the early campaign. Check the December 9 code review and find your next route.",
+      "updated": "2026-12-02",
+      "category": "Roblox Guides",
+      "publisher": "Independent guide",
+      "url": "https://www.animemonguides.wiki/",
+      "links": [
+        {
+          "label": "Visit guide hub",
+          "url": "https://www.animemonguides.wiki/"
+        },
+        {
+          "label": "Getting started",
+          "url": "https://www.animemonguides.wiki/guide/"
+        },
+        {
+          "label": "Code checks",
+          "url": "https://www.animemonguides.wiki/codes/"
+        }
+      ]
+    },
+    {
+      "name": "Attack on Titan 3",
+      "description": "Independent Attack on Titan 3 guides and source notes on gameplay, features, release information, Steam and purchasing, with evidence limits clearly stated.",
+      "updated": "2026-12-08",
+      "category": "PC / Indie Guides",
+      "publisher": "Independent guide",
+      "url": "https://www.attackontitan3guides.site/",
+      "links": [
+        {
+          "label": "Visit guide hub",
+          "url": "https://www.attackontitan3guides.site/"
+        },
+        {
+          "label": "Platforms & access",
+          "url": "https://www.attackontitan3guides.site/platform/"
+        },
+        {
+          "label": "Game mechanics",
+          "url": "https://www.attackontitan3guides.site/mechanics/"
+        },
+        {
+          "label": "Release information",
+          "url": "https://www.attackontitan3guides.site/release/"
+        }
+      ]
+    },
+    {
+      "name": "Create Swords",
+      "description": "Explore the Create Swords Wiki for Roblox codes, rare metals, sword forging, worker guides, upgrades, and tips to build a profitable sword empire.",
+      "updated": "2026-12-03",
+      "category": "Roblox Guides",
+      "publisher": "Independent guide",
+      "url": "https://www.createswordsguides.wiki/",
+      "links": [
+        {
+          "label": "Visit guide hub",
+          "url": "https://www.createswordsguides.wiki/"
+        },
+        {
+          "label": "Getting started",
+          "url": "https://www.createswordsguides.wiki/guide/"
+        },
+        {
+          "label": "Code checks",
+          "url": "https://www.createswordsguides.wiki/codes/"
+        }
+      ]
+    },
+    {
+      "name": "Drunken Goddess Reflux",
+      "description": "Drunken Goddess Reflux guides to drinking roulette, cards, Femme Soule, release information and music. An independent companion for the Steam PC game.",
+      "updated": "2026-12-09",
+      "category": "PC / Indie Guides",
+      "publisher": "Independent guide",
+      "url": "https://www.drunkengoddessreflux.site/",
+      "links": [
+        {
+          "label": "Visit guide hub",
+          "url": "https://www.drunkengoddessreflux.site/"
+        },
+        {
+          "label": "Getting started",
+          "url": "https://www.drunkengoddessreflux.site/guide/"
+        },
+        {
+          "label": "Release information",
+          "url": "https://www.drunkengoddessreflux.site/release/"
+        }
+      ]
+    },
+    {
+      "name": "Echoranch",
+      "description": "Echoranch Steam information and source-backed guides for the PC farming and survival game from WILDERTEK.",
+      "updated": "2026-12-07",
+      "category": "PC / Indie Guides",
+      "publisher": "Independent guide",
+      "url": "https://www.echoranchguides.wiki/",
+      "links": [
+        {
+          "label": "Visit guide hub",
+          "url": "https://www.echoranchguides.wiki/"
+        },
+        {
+          "label": "Platforms & access",
+          "url": "https://www.echoranchguides.wiki/platform/"
+        }
+      ]
+    },
+    {
+      "name": "Guns of Eschaton",
+      "description": "Guns of Eschaton: explore combat, weapons, abilities, release information and the occult Western world through source-linked guides.",
+      "updated": "2026-12-08",
+      "category": "PC / Indie Guides",
+      "publisher": "Independent guide",
+      "url": "https://www.gunsofeschatonguides.wiki/",
+      "links": [
+        {
+          "label": "Visit guide hub",
+          "url": "https://www.gunsofeschatonguides.wiki/"
+        },
+        {
+          "label": "Getting started",
+          "url": "https://www.gunsofeschatonguides.wiki/guide/"
+        },
+        {
+          "label": "Platforms & access",
+          "url": "https://www.gunsofeschatonguides.wiki/platform/"
+        },
+        {
+          "label": "Release information",
+          "url": "https://www.gunsofeschatonguides.wiki/release/"
+        }
+      ]
+    },
+    {
+      "name": "Night Camp",
+      "description": "Explore the Night Camp Wiki for Fire Mage build planning, classes, the world map and official app links. Start with the guide that fits your next step.",
+      "updated": "2026-11-22",
+      "category": "PC / Indie Guides",
+      "publisher": "Independent guide",
+      "url": "https://www.nightcampguides.wiki/",
+      "links": [
+        {
+          "label": "Visit guide hub",
+          "url": "https://www.nightcampguides.wiki/"
+        },
+        {
+          "label": "Getting started",
+          "url": "https://www.nightcampguides.wiki/guide/"
+        }
+      ]
+    },
+    {
+      "name": "Road to Area 51",
+      "description": "Explore Road to Area 51 on Roblox with guides to getting started and finding code information, with source notes and links to the official game.",
+      "updated": "2026-12-08",
+      "category": "Roblox Guides",
+      "publisher": "Independent guide",
+      "url": "https://www.roadtoarea51guide.wiki/",
+      "links": [
+        {
+          "label": "Visit guide hub",
+          "url": "https://www.roadtoarea51guide.wiki/"
+        },
+        {
+          "label": "Code checks",
+          "url": "https://www.roadtoarea51guide.wiki/codes/"
+        },
+        {
+          "label": "Platforms & access",
+          "url": "https://www.roadtoarea51guide.wiki/platform/"
+        }
+      ]
+    },
+    {
+      "name": "SCRAPSCRAP",
+      "description": "SCRAPSCRAP Wiki & Guide for Scrap Scrap: find the documented trinkets, check Last Trinket limits and follow the No Reboot route without changing your save plan.",
+      "updated": "2026-12-04",
+      "category": "PC / Indie Guides",
+      "publisher": "Independent guide",
+      "url": "https://www.scrapscrapguides.wiki/",
+      "links": [
+        {
+          "label": "Visit guide hub",
+          "url": "https://www.scrapscrapguides.wiki/"
+        },
+        {
+          "label": "Getting started",
+          "url": "https://www.scrapscrapguides.wiki/guide/"
+        }
+      ]
+    },
+    {
+      "name": "Sheru Bhai Life Simulator",
+      "description": "Explore Sheru Bhai Life Simulator with official download links, gameplay guides, luxury cars, controls, the royal mansion, update news and helpful tips.",
+      "updated": "2026-11-25",
+      "category": "PC / Indie Guides",
+      "publisher": "Independent guide",
+      "url": "https://www.sherubhailifesimulatorguides.wiki/",
+      "links": [
+        {
+          "label": "Visit guide hub",
+          "url": "https://www.sherubhailifesimulatorguides.wiki/"
+        },
+        {
+          "label": "Getting started",
+          "url": "https://www.sherubhailifesimulatorguides.wiki/guide/"
+        }
+      ]
+    },
+    {
+      "name": "STAGE TOUR",
+      "description": "STAGE TOUR guides to songs, instruments, controller compatibility, multiplayer, platforms and release information.",
+      "updated": "2026-12-09",
+      "category": "PC / Indie Guides",
+      "publisher": "Independent guide",
+      "url": "https://www.stagetourguides.wiki/",
+      "links": [
+        {
+          "label": "Visit guide hub",
+          "url": "https://www.stagetourguides.wiki/"
+        },
+        {
+          "label": "Platforms & access",
+          "url": "https://www.stagetourguides.wiki/platform/"
+        },
+        {
+          "label": "Release information",
+          "url": "https://www.stagetourguides.wiki/release/"
+        }
+      ]
+    },
+    {
+      "name": "TROLLHEIM: GNOMES",
+      "description": "Explore TROLLHEIM: GNOMES guides for survival, crafting, treehouse building, mythical Vasen, co-op play, playtest access, release news, and beginner tips.",
+      "updated": "2026-11-15",
+      "category": "PC / Indie Guides",
+      "publisher": "Independent guide",
+      "url": "https://www.trollheimgnomesguides.wiki/",
+      "links": [
+        {
+          "label": "Visit guide hub",
+          "url": "https://www.trollheimgnomesguides.wiki/"
+        },
+        {
+          "label": "Getting started",
+          "url": "https://www.trollheimgnomesguides.wiki/guide/"
+        }
+      ]
+    },
+    {
+      "name": "Warframe Tau",
+      "description": "Explore Warframe Tau with quest walkthroughs, Brysko builds, weapon guides, Tau damage mods, Fornax and Perita maps, farming tips, and expansion updates.",
+      "updated": "2026-12-01",
+      "category": "PC / Indie Guides",
+      "publisher": "Independent guide",
+      "url": "https://www.warframetauguides.wiki/",
+      "links": [
+        {
+          "label": "Visit guide hub",
+          "url": "https://www.warframetauguides.wiki/"
+        },
+        {
+          "label": "Getting started",
+          "url": "https://www.warframetauguides.wiki/guide/"
+        },
+        {
+          "label": "Updates",
+          "url": "https://www.warframetauguides.wiki/updates/"
+        }
+      ]
+    }
+  ]
+}
