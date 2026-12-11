@@ -10,6 +10,50 @@
   },
   "entries": [
     {
+      "name": "99 Nights in the Forest",
+      "description": "Build a reliable forest camp with practical survival, class, crafting and code-verification guides.",
+      "updated": "2026-12-11",
+      "category": "Roblox Guides",
+      "publisher": "PatchManual",
+      "url": "https://www.patchmanual.com/games/99-nights-in-the-forest/",
+      "links": [
+        {
+          "label": "Game guides",
+          "url": "https://www.patchmanual.com/games/99-nights-in-the-forest/"
+        },
+        {
+          "label": "Code checks",
+          "url": "https://www.patchmanual.com/games/99-nights-in-the-forest/codes/"
+        },
+        {
+          "label": "Start here",
+          "url": "https://www.patchmanual.com/games/99-nights-in-the-forest/overview/"
+        }
+      ]
+    },
+    {
+      "name": "Anime Vanguards",
+      "description": "Build a reliable Kitawari tower-defense squad, compare units and traits, plan Gem progression and verify code rewards.",
+      "updated": "2026-12-11",
+      "category": "Roblox Guides",
+      "publisher": "PatchManual",
+      "url": "https://www.patchmanual.com/games/anime-vanguards/",
+      "links": [
+        {
+          "label": "Game guides",
+          "url": "https://www.patchmanual.com/games/anime-vanguards/"
+        },
+        {
+          "label": "Code checks",
+          "url": "https://www.patchmanual.com/games/anime-vanguards/codes/"
+        },
+        {
+          "label": "Start here",
+          "url": "https://www.patchmanual.com/games/anime-vanguards/overview/"
+        }
+      ]
+    },
+    {
       "name": "Blox Fruits",
       "description": "Practical Blox Fruits guides for choosing a grinding fruit, planning quests, and checking official code channels.",
       "updated": "2026-12-11",
@@ -28,6 +72,28 @@
         {
           "label": "Start here",
           "url": "https://www.patchmanual.com/games/blox-fruits/overview/"
+        }
+      ]
+    },
+    {
+      "name": "Blue Lock Rivals",
+      "description": "Learn practical 5v5 football, choose a Style and Flow for your role, and verify controls, spins and code eligibility.",
+      "updated": "2026-12-11",
+      "category": "Roblox Guides",
+      "publisher": "PatchManual",
+      "url": "https://www.patchmanual.com/games/blue-lock-rivals/",
+      "links": [
+        {
+          "label": "Game guides",
+          "url": "https://www.patchmanual.com/games/blue-lock-rivals/"
+        },
+        {
+          "label": "Code checks",
+          "url": "https://www.patchmanual.com/games/blue-lock-rivals/codes/"
+        },
+        {
+          "label": "Start here",
+          "url": "https://www.patchmanual.com/games/blue-lock-rivals/overview/"
         }
       ]
     },
@@ -98,6 +164,32 @@
       ]
     },
     {
+      "name": "PatchManual Interactive Game Tools",
+      "description": "Plan Blox Fruits mastery, compare Fisch catch profits and estimate Grow a Garden crop values with interactive calculators and editable assumptions.",
+      "updated": "2026-12-10",
+      "category": "Interactive Tools",
+      "publisher": "PatchManual",
+      "url": "https://www.patchmanual.com/tools/",
+      "links": [
+        {
+          "label": "Browse all tools",
+          "url": "https://www.patchmanual.com/tools/"
+        },
+        {
+          "label": "Blox Fruits Mastery Calculator",
+          "url": "https://www.patchmanual.com/tools/blox-fruits-mastery-calculator/"
+        },
+        {
+          "label": "Fisch Catch Profit Calculator",
+          "url": "https://www.patchmanual.com/tools/fisch-catch-profit-calculator/"
+        },
+        {
+          "label": "Grow a Garden Crop Calculator",
+          "url": "https://www.patchmanual.com/tools/grow-a-garden-crop-calculator/"
+        }
+      ]
+    },
+    {
       "name": "R.E.P.O.",
       "description": "Protect valuables, respond to monsters, choose useful upgrades and coordinate co-op extractions in semiwork’s physics horror game.",
       "updated": "2026-12-11",
@@ -130,6 +222,28 @@
         {
           "label": "Start here",
           "url": "https://www.patchmanual.com/games/schedule-1/overview/"
+        }
+      ]
+    },
+    {
+      "name": "Steal a Brainrot",
+      "description": "Compare protected income, rarity and rebirth decisions, and check the real status of promotional rewards.",
+      "updated": "2026-12-11",
+      "category": "Roblox Guides",
+      "publisher": "PatchManual",
+      "url": "https://www.patchmanual.com/games/steal-a-brainrot/",
+      "links": [
+        {
+          "label": "Game guides",
+          "url": "https://www.patchmanual.com/games/steal-a-brainrot/"
+        },
+        {
+          "label": "Code checks",
+          "url": "https://www.patchmanual.com/games/steal-a-brainrot/codes/"
+        },
+        {
+          "label": "Start here",
+          "url": "https://www.patchmanual.com/games/steal-a-brainrot/overview/"
         }
       ]
     },
