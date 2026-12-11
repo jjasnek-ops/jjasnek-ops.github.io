@@ -21,7 +21,12 @@ import xml.etree.ElementTree as ET
 BASE = "https://jjasnek-ops.github.io/"
 HUB = "https://www.patchmanual.com/"
 PUBLIC_FILES = ("index.html", "catalog.json", "README.md", "sitemap.xml", "robots.txt")
-CATEGORIES = ("Featured Hub: PatchManual", "Roblox Guides", "PC / Indie Guides")
+CATEGORIES = ("Featured Hub: PatchManual", "Roblox Guides", "PC / Indie Guides", "Interactive Tools")
+TOOLS = (
+    ("Blox Fruits Mastery Calculator", "blox-fruits-mastery-calculator"),
+    ("Fisch Catch Profit Calculator", "fisch-catch-profit-calculator"),
+    ("Grow a Garden Crop Calculator", "grow-a-garden-crop-calculator"),
+)
 
 
 def public_text(value):
@@ -174,6 +179,17 @@ def build_catalog(games, queue, registry, inspect=inspect_site):
         entries.append({"name": public_text(game["name"]), "description": public_text(game["descriptions"]["en"]),
                         "updated": iso_date(game["updatedAt"]), "category": platform,
                         "publisher": "PatchManual", "url": url, "links": links})
+    tools_url = HUB + "tools/"
+    tool_links = [resource("Browse all tools", tools_url)] + [
+        resource(label, tools_url + slug + "/") for label, slug in TOOLS
+    ]
+    source = metadata["www.patchmanual.com"]
+    if any(link["url"] not in source["locations"] for link in tool_links):
+        raise ValueError("Interactive tools are not in the published sitemap")
+    entries.append({"name": "PatchManual Interactive Game Tools",
+                    "description": "Plan Blox Fruits mastery, compare Fisch catch profits and estimate Grow a Garden crop values with interactive calculators and editable assumptions.",
+                    "updated": iso_date(queue["requested_date"]), "category": "Interactive Tools",
+                    "publisher": "PatchManual", "url": tools_url, "links": tool_links})
     for site in sites:
         domain = domain_name(site["domain"])
         source = metadata[domain]
@@ -229,11 +245,11 @@ def render_html(catalog):
 </style></head><body><a class="skip" href="#directory">Skip to the guide directory</a>
 <header><div class="shell nav"><a class="brand" href="./"><span class="mark" aria-hidden="true">[g]</span>Open Game Directory</a><nav aria-label="Main"><a href="#directory">Find a guide</a><a href="catalog.json">Open catalog</a><a href="https://github.com/jjasnek-ops/jjasnek-ops.github.io">Source</a></nav></div></header>
 <main class="shell"><section class="hero" aria-labelledby="hero-title"><div><p class="eyebrow">Less searching. More playing.</p><h1 id="hero-title">Open Game Guides <span>&amp; Patch Directory</span></h1><p class="intro">Find your next route, build or code check. A searchable collection of practical game resources, with direct links to the guides you need.</p></div>
-<aside class="featured" aria-labelledby="featured-title"><p class="eyebrow">Featured hub</p><h2 id="featured-title">PatchManual</h2><p>Roblox adventures, co-op survival and indie games. Browse focused game guides, redemption help and update explainers.</p><a class="primary" href="https://www.patchmanual.com/" target="_blank" rel="noopener">Explore PatchManual</a><span class="stamp">''' + str(sum(e['publisher'] == 'PatchManual' for e in catalog['entries'])) + ''' game collections · Choose a game below</span></aside></section>
+<aside class="featured" aria-labelledby="featured-title"><p class="eyebrow">Featured hub</p><h2 id="featured-title">PatchManual</h2><p>Roblox adventures, co-op survival and indie games. Browse focused game guides, redemption help, update explainers and interactive calculators.</p><a class="primary" href="https://www.patchmanual.com/" target="_blank" rel="noopener">Explore PatchManual</a><span class="stamp">''' + str(sum(e['publisher'] == 'PatchManual' and e['category'] != 'Interactive Tools' for e in catalog['entries'])) + ''' game collections · Interactive tools below</span></aside></section>
 <section id="directory" aria-labelledby="directory-title"><div class="directory-head"><div><h2 id="directory-title">Find your next good run</h2><p>Pick a game. Go straight to something useful.</p></div><div class="search-wrap"><label for="search">Search the directory</label><input id="search" type="search" placeholder="Try Fisch, crafting, codes…" autocomplete="off"></div></div>
 <div class="filters" role="group" aria-label="Filter guides"><button type="button" data-filter="All" aria-pressed="true">All guides</button>''' + ''.join(f'<button type="button" data-filter="{html.escape(c)}" aria-pressed="false">{html.escape(c)}</button>' for c in CATEGORIES) + '''</div>
-<p id="result-count" role="status" aria-live="polite">''' + str(len(cards)) + ''' game collections</p><div class="grid">''' + '\n'.join(cards) + '''</div><p class="empty" id="empty" hidden>No matching guides. Try another game or clear your filters.</p>
-<noscript><p>All game collections are listed below. Enable JavaScript for instant search and filters.</p></noscript></section>
+<p id="result-count" role="status" aria-live="polite">''' + str(len(cards)) + ''' guide collections and tools</p><div class="grid">''' + '\n'.join(cards) + '''</div><p class="empty" id="empty" hidden>No matching guides or tools. Try another search or clear your filters.</p>
+<noscript><p>All guide collections and tools are listed above. Enable JavaScript for instant search and filters.</p></noscript></section>
 <section class="notes" aria-label="About this directory"><div><h2>Useful links, openly available</h2><p>Browse without an account. The <a href="catalog.json">JSON catalog</a> is available for players and developers to reuse. This directory and its first-party guide sites share a maintainer. These are independent fan resources, unaffiliated with the game developers.</p></div><div><h2>Check the guide, then the game</h2><p>Listing dates reflect source metadata, not live gameplay verification. Codes can expire and release plans can change. Follow each guide’s source notes and use the official game or developer channels for final confirmation.</p></div></section></main>
 <footer><div class="shell footer-row"><span>Open Game Directory · Catalog updated ''' + catalog['updated'] + '''</span><nav aria-label="Resources"><a href="README.md">About &amp; reuse</a><a href="sitemap.xml">Sitemap</a><a href="https://github.com/jjasnek-ops/jjasnek-ops.github.io">Contribute</a></nav></div></footer>
 <script>
@@ -250,7 +266,7 @@ function applyFilters() {
     card.hidden = !(matchesCategory && matchesSearch);
     if (!card.hidden) count++;
   }
-  document.querySelector('#result-count').textContent = `${count} of ${cards.length} game collections`;
+  document.querySelector('#result-count').textContent = `${count} of ${cards.length} guide collections and tools`;
   document.querySelector('#empty').hidden = count !== 0;
 }
 search.addEventListener('input', applyFilters);
@@ -273,7 +289,7 @@ def render_readme(catalog):
              f"Featured hub: [PatchManual]({HUB}). Practical guides, code checks and update resources.", "",
              "Independent fan resources. This directory and its first-party guide sites share a maintainer; they are not affiliated with the game developers.", "",
              "Listing dates reflect source metadata, not a promise of live gameplay verification. Codes and release information can change.", "",
-             "| Game | Collection | Updated | Guide links |", "| --- | --- | --- | --- |"]
+             "| Game or tool | Collection | Updated | Resource links |", "| --- | --- | --- | --- |"]
     for entry in catalog["entries"]:
         links = " · ".join(f"[{markdown_text(link['label'])}]({link['url']})" for link in entry['links'])
         lines.append(f"| [{markdown_text(entry['name'])}]({entry['url']}) | {entry['category']} · {entry['publisher']} | {entry['updated']} | {links} |")

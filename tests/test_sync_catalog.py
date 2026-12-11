@@ -22,7 +22,8 @@ class CatalogTests(unittest.TestCase):
         if domain == "www.patchmanual.com":
             return {"url": sync.HUB, "description": "Game guides", "roblox": True,
                     "platforms": {sync.HUB + "games/fisch/": "Roblox Guides"},
-                    "locations": [sync.HUB + "games/fisch/", sync.HUB + "games/fisch/codes/"]}
+                    "locations": [sync.HUB + "games/fisch/", sync.HUB + "games/fisch/codes/", sync.HUB + "tools/"] +
+                                 [sync.HUB + "tools/" + slug + "/" for _, slug in sync.TOOLS]}
         return {"url": "https://www.example.org/", "description": "Crafting and exploration.", "roblox": False,
                 "locations": ["https://www.example.org/guide/", "https://www.example.org/platform/"]}
 
@@ -57,16 +58,33 @@ class CatalogTests(unittest.TestCase):
 
     def test_published_games_and_verified_routes(self):
         catalog = self.catalog()
-        self.assertEqual(len(catalog['entries']), 2)
+        self.assertEqual(len(catalog['entries']), 3)
         fisch = catalog['entries'][0]
         self.assertEqual(fisch['url'], sync.HUB + 'games/fisch/')
         self.assertEqual([link['label'] for link in fisch['links']], ['Game guides', 'Code checks'])
-        self.assertEqual(catalog['entries'][1]['category'], 'PC / Indie Guides')
+        tools = catalog['entries'][1]
+        self.assertEqual(tools['category'], 'Interactive Tools')
+        self.assertEqual(tools['url'], sync.HUB + 'tools/')
+        self.assertEqual(len(tools['links']), 4)
+        for link in tools['links']:
+            self.assertIn(link['url'], self.inspect('www.patchmanual.com')['locations'])
+            files = sync.render_files(catalog)
+            for name in ('index.html', 'catalog.json', 'README.md'):
+                self.assertIn(link['url'], files[name])
+        self.assertEqual(catalog['entries'][2]['category'], 'PC / Indie Guides')
+        for missing in tools['links']:
+            def incomplete(domain):
+                metadata = self.inspect(domain)
+                if domain == 'www.patchmanual.com':
+                    metadata['locations'].remove(missing['url'])
+                return metadata
+            with self.subTest(missing=missing['url']), self.assertRaises(ValueError):
+                sync.build_catalog(self.games, self.queue, self.registry, incomplete)
 
     def test_sample_and_unpublished_games_excluded(self):
         for field in ({'sample': True}, {'status': 'offline'}):
             self.games[0].update(field)
-            self.assertEqual(len(self.catalog()['entries']), 1)
+            self.assertEqual(len(self.catalog()['entries']), 2)
             self.games[0] = {**self.games[0], 'sample': False, 'status': 'online'}
         self.games[0]['slug'] = 'not-published'
         with self.assertRaises(ValueError):
