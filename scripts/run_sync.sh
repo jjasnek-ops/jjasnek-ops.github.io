@@ -9,7 +9,10 @@ printf 'Sync started at %s\n' "$(date -u +%FT%TZ)"
 cd -- "$(dirname -- "${BASH_SOURCE[0]}")/.."
 
 [[ "$(git branch --show-current)" == main ]] || { printf 'Expected main branch\n'; exit 1; }
-[[ "$(git remote get-url origin)" =~ ^https://github.com/jjasnek-ops/jjasnek-ops.github.io(\.git)?$ ]] || { printf 'Unexpected origin\n'; exit 1; }
+case "$(git remote get-url origin)" in
+  https://github.com/jjasnek-ops/jjasnek-ops.github.io|https://github.com/jjasnek-ops/jjasnek-ops.github.io.git) ;;
+  *) printf 'Unexpected origin\n'; exit 1 ;;
+esac
 git diff --cached --quiet || { printf 'Refusing to include pre-staged changes\n'; exit 1; }
 
 export GAME_CATALOG_SOURCE="${GAME_CATALOG_SOURCE:-$(git config --local --get catalog.games)}"
