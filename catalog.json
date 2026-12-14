@@ -2,7 +2,7 @@
   "schema_version": 1,
   "title": "Open Game Guides & Patch Directory",
   "url": "https://jjasnek-ops.github.io/",
-  "updated": "2026-12-11",
+  "updated": "2026-12-12",
   "featured_hub": {
     "name": "PatchManual",
     "url": "https://www.patchmanual.com/",
@@ -50,6 +50,20 @@
         {
           "label": "Start here",
           "url": "https://www.patchmanual.com/games/anime-vanguards/overview/"
+        }
+      ]
+    },
+    {
+      "name": "Baldur's Gate 3",
+      "description": "Practical Baldur's Gate 3 guides for the Arcane Tower elevator, inventory and camp storage, long rests and the Risen Road Toll House cellar.",
+      "updated": "2026-12-12",
+      "category": "PC / Indie Guides",
+      "publisher": "PatchManual",
+      "url": "https://www.patchmanual.com/games/baldurs-gate-3/",
+      "links": [
+        {
+          "label": "Game guides",
+          "url": "https://www.patchmanual.com/games/baldurs-gate-3/"
         }
       ]
     },
@@ -166,7 +180,7 @@
     {
       "name": "PatchManual Interactive Game Tools",
       "description": "Plan Blox Fruits mastery, compare Fisch catch profits and estimate Grow a Garden crop values with interactive calculators and editable assumptions.",
-      "updated": "2026-12-10",
+      "updated": "2026-12-11",
       "category": "Interactive Tools",
       "publisher": "PatchManual",
       "url": "https://www.patchmanual.com/tools/",
@@ -226,6 +240,20 @@
       ]
     },
     {
+      "name": "Stardew Valley",
+      "description": "Practical Stardew Valley guides for spring crops, Community Center bundles, greenhouse setup and a first fishing trip.",
+      "updated": "2026-12-12",
+      "category": "PC / Indie Guides",
+      "publisher": "PatchManual",
+      "url": "https://www.patchmanual.com/games/stardew-valley/",
+      "links": [
+        {
+          "label": "Game guides",
+          "url": "https://www.patchmanual.com/games/stardew-valley/"
+        }
+      ]
+    },
+    {
       "name": "Steal a Brainrot",
       "description": "Compare protected income, rarity and rebirth decisions, and check the real status of promotional rewards.",
       "updated": "2026-12-11",
@@ -244,6 +272,42 @@
         {
           "label": "Start here",
           "url": "https://www.patchmanual.com/games/steal-a-brainrot/overview/"
+        }
+      ]
+    },
+    {
+      "name": "Terraria",
+      "description": "Practical Terraria guides for valid NPC housing, pylon networks, fishing ponds and herb farms, with clear setup and troubleshooting steps.",
+      "updated": "2026-12-12",
+      "category": "PC / Indie Guides",
+      "publisher": "PatchManual",
+      "url": "https://www.patchmanual.com/games/terraria/",
+      "links": [
+        {
+          "label": "Game guides",
+          "url": "https://www.patchmanual.com/games/terraria/"
+        }
+      ]
+    },
+    {
+      "name": "Abyssal Lapidary",
+      "description": "Abyssal Lapidary guides to gems, cutting, tools and workshop life in Fathomholm, with source-backed platform and developer information.",
+      "updated": "2026-12-11",
+      "category": "PC / Indie Guides",
+      "publisher": "Independent guide",
+      "url": "https://www.abyssallapidaryguides.wiki/",
+      "links": [
+        {
+          "label": "Visit guide hub",
+          "url": "https://www.abyssallapidaryguides.wiki/"
+        },
+        {
+          "label": "Getting started",
+          "url": "https://www.abyssallapidaryguides.wiki/guide/"
+        },
+        {
+          "label": "Platforms & access",
+          "url": "https://www.abyssallapidaryguides.wiki/platform/"
         }
       ]
     },
@@ -275,7 +339,7 @@
     },
     {
       "name": "Anime Pixel Legends",
-      "description": "Explore the Anime Pixel Legends Wiki: best teams, team builder, builds, tier list, beginner guide, code checks and Discord links for Update 3.",
+      "description": "Explore the Anime Pixel Legends wiki for code level gates, hero roles, awakening comparisons, team planning and beginner guides for the Roblox RPG.",
       "updated": "2026-12-02",
       "category": "Roblox Guides",
       "publisher": "Independent guide",
@@ -366,6 +430,28 @@
       ]
     },
     {
+      "name": "DokeV",
+      "description": "Explore DokeV by Pearl Abyss: Dokebi creatures, gameplay, release information, platforms and trailers, with clear distinctions between confirmed facts and unknowns.",
+      "updated": "2026-12-10",
+      "category": "PC / Indie Guides",
+      "publisher": "Independent guide",
+      "url": "https://www.dokevguides.wiki/",
+      "links": [
+        {
+          "label": "Visit guide hub",
+          "url": "https://www.dokevguides.wiki/"
+        },
+        {
+          "label": "Platforms & access",
+          "url": "https://www.dokevguides.wiki/platform/"
+        },
+        {
+          "label": "Release information",
+          "url": "https://www.dokevguides.wiki/release/"
+        }
+      ]
+    },
+    {
       "name": "Drunken Goddess Reflux",
       "description": "Drunken Goddess Reflux guides to drinking roulette, cards, Femme Soule, release information and music. An independent companion for the Steam PC game.",
       "updated": "2026-12-09",
@@ -388,20 +474,28 @@
       ]
     },
     {
-      "name": "Echoranch",
-      "description": "Echoranch Steam information and source-backed guides for the PC farming and survival game from WILDERTEK.",
-      "updated": "2026-12-07",
+      "name": "Dumpster Gang",
+      "description": "Explore Dumpster Gang guides to hats, the Exterminator, co-op play, characters and Steam platforms, with source notes and links to official game information.",
+      "updated": "2026-12-11",
       "category": "PC / Indie Guides",
       "publisher": "Independent guide",
-      "url": "https://www.echoranchguides.wiki/",
+      "url": "https://www.dumpstergangguide.wiki/",
       "links": [
         {
           "label": "Visit guide hub",
-          "url": "https://www.echoranchguides.wiki/"
+          "url": "https://www.dumpstergangguide.wiki/"
+        },
+        {
+          "label": "Getting started",
+          "url": "https://www.dumpstergangguide.wiki/guide/"
         },
         {
           "label": "Platforms & access",
-          "url": "https://www.echoranchguides.wiki/platform/"
+          "url": "https://www.dumpstergangguide.wiki/platform/"
+        },
+        {
+          "label": "Release information",
+          "url": "https://www.dumpstergangguide.wiki/release/"
         }
       ]
     },
@@ -432,6 +526,46 @@
       ]
     },
     {
+      "name": "I Am Cat Vacation",
+      "description": "Explore I Am Cat Vacation with VR platform guides, PS5 headset requirements, Steam release status and a look at the beach adventure trailer.",
+      "updated": "2026-12-10",
+      "category": "PC / Indie Guides",
+      "publisher": "Independent guide",
+      "url": "https://www.iamcatvacation.wiki/",
+      "links": [
+        {
+          "label": "Visit guide hub",
+          "url": "https://www.iamcatvacation.wiki/"
+        },
+        {
+          "label": "Platforms & access",
+          "url": "https://www.iamcatvacation.wiki/platform/"
+        },
+        {
+          "label": "Release information",
+          "url": "https://www.iamcatvacation.wiki/release/"
+        }
+      ]
+    },
+    {
+      "name": "Injustice 3",
+      "description": "Explore Injustice 3 news, roster updates, release date details and reported leaks. Follow sourced reporting while official confirmation remains pending.",
+      "updated": "2026-12-10",
+      "category": "PC / Indie Guides",
+      "publisher": "Independent guide",
+      "url": "https://www.injustice3guides.wiki/",
+      "links": [
+        {
+          "label": "Visit guide hub",
+          "url": "https://www.injustice3guides.wiki/"
+        },
+        {
+          "label": "Release information",
+          "url": "https://www.injustice3guides.wiki/release/"
+        }
+      ]
+    },
+    {
       "name": "Night Camp",
       "description": "Explore the Night Camp Wiki for Fire Mage build planning, classes, the world map and official app links. Start with the guide that fits your next step.",
       "updated": "2026-11-22",
@@ -446,6 +580,64 @@
         {
           "label": "Getting started",
           "url": "https://www.nightcampguides.wiki/guide/"
+        }
+      ]
+    },
+    {
+      "name": "PatchManual evergreen game guides",
+      "description": "Practical Roblox, Steam and indie game guides: redemption help, tier lists, progression routes and update explainers.",
+      "updated": "2026-12-11",
+      "category": "Roblox Guides",
+      "publisher": "Independent guide",
+      "url": "https://www.patchmanual.com/",
+      "links": [
+        {
+          "label": "Visit guide hub",
+          "url": "https://www.patchmanual.com/"
+        }
+      ]
+    },
+    {
+      "name": "Playrooms",
+      "description": "Explore Playrooms walkthroughs, ball collection tips, upgrades, room guides, demo strategies, and survival advice for this eerie psychological horror game.",
+      "updated": "2026-11-03",
+      "category": "PC / Indie Guides",
+      "publisher": "Independent guide",
+      "url": "https://www.playroomsguides.wiki/",
+      "links": [
+        {
+          "label": "Visit guide hub",
+          "url": "https://www.playroomsguides.wiki/"
+        },
+        {
+          "label": "Getting started",
+          "url": "https://www.playroomsguides.wiki/guide/"
+        },
+        {
+          "label": "Updates",
+          "url": "https://www.playroomsguides.wiki/updates/"
+        }
+      ]
+    },
+    {
+      "name": "Quickdrive",
+      "description": "Explore Quickdrive guides for high-speed traffic racing, multiplayer races, driving controls, route strategies, and practical tips to improve your runs.",
+      "updated": "2026-12-10",
+      "category": "PC / Indie Guides",
+      "publisher": "Independent guide",
+      "url": "https://www.quickdriveguides.wiki/",
+      "links": [
+        {
+          "label": "Visit guide hub",
+          "url": "https://www.quickdriveguides.wiki/"
+        },
+        {
+          "label": "Platforms & access",
+          "url": "https://www.quickdriveguides.wiki/platform/"
+        },
+        {
+          "label": "Release information",
+          "url": "https://www.quickdriveguides.wiki/release/"
         }
       ]
     },
@@ -566,6 +758,28 @@
         {
           "label": "Updates",
           "url": "https://www.warframetauguides.wiki/updates/"
+        }
+      ]
+    },
+    {
+      "name": "We Were Here Tomorrow",
+      "description": "Explore We Were Here Tomorrow walkthroughs, puzzle solutions, co-op tips, crossplay help, and chapter guides to solve every mystery with your partner.",
+      "updated": "2026-10-22",
+      "category": "PC / Indie Guides",
+      "publisher": "Independent guide",
+      "url": "https://www.wewereheretomorrowguides.wiki/",
+      "links": [
+        {
+          "label": "Visit guide hub",
+          "url": "https://www.wewereheretomorrowguides.wiki/"
+        },
+        {
+          "label": "Getting started",
+          "url": "https://www.wewereheretomorrowguides.wiki/guide/"
+        },
+        {
+          "label": "Release information",
+          "url": "https://www.wewereheretomorrowguides.wiki/release/"
         }
       ]
     }
