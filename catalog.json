@@ -2,7 +2,7 @@
   "schema_version": 1,
   "title": "Open Game Guides & Patch Directory",
   "url": "https://jjasnek-ops.github.io/",
-  "updated": "2026-12-12",
+  "updated": "2026-12-17",
   "featured_hub": {
     "name": "PatchManual",
     "url": "https://www.patchmanual.com/",
@@ -12,7 +12,7 @@
     {
       "name": "99 Nights in the Forest",
       "description": "Build a reliable forest camp with practical survival, class, crafting and code-verification guides.",
-      "updated": "2026-12-11",
+      "updated": "2026-12-15",
       "category": "Roblox Guides",
       "publisher": "PatchManual",
       "url": "https://www.patchmanual.com/games/99-nights-in-the-forest/",
@@ -56,7 +56,7 @@
     {
       "name": "Baldur's Gate 3",
       "description": "Practical Baldur's Gate 3 guides for the Arcane Tower elevator, inventory and camp storage, long rests and the Risen Road Toll House cellar.",
-      "updated": "2026-12-12",
+      "updated": "2026-12-15",
       "category": "PC / Indie Guides",
       "publisher": "PatchManual",
       "url": "https://www.patchmanual.com/games/baldurs-gate-3/",
@@ -112,9 +112,23 @@
       ]
     },
     {
+      "name": "Clair Obscur: Expedition 33",
+      "description": "Learn enemy rhythms, budget Lumina points, coordinate Maelle and Lune, and decide which weapons deserve your catalysts.",
+      "updated": "2026-12-15",
+      "category": "PC / Indie Guides",
+      "publisher": "PatchManual",
+      "url": "https://www.patchmanual.com/games/clair-obscur-expedition-33/",
+      "links": [
+        {
+          "label": "Game guides",
+          "url": "https://www.patchmanual.com/games/clair-obscur-expedition-33/"
+        }
+      ]
+    },
+    {
       "name": "Dress To Impress",
       "description": "Build readable runway outfits with layering advice, code verification, and a careful guide to updates and quests.",
-      "updated": "2026-12-11",
+      "updated": "2026-12-15",
       "category": "Roblox Guides",
       "publisher": "PatchManual",
       "url": "https://www.patchmanual.com/games/dress-to-impress/",
@@ -134,9 +148,37 @@
       ]
     },
     {
+      "name": "Elden Ring",
+      "description": "Explore Limgrave in the original Elden Ring, unlock leveling and Torrent, and prepare a weapon and stamina routine before tougher fights.",
+      "updated": "2026-12-17",
+      "category": "PC / Indie Guides",
+      "publisher": "PatchManual",
+      "url": "https://www.patchmanual.com/games/elden-ring/",
+      "links": [
+        {
+          "label": "Game guides",
+          "url": "https://www.patchmanual.com/games/elden-ring/"
+        }
+      ]
+    },
+    {
+      "name": "Factorio",
+      "description": "Build a working steam power block and follow iron and copper through a small automation science line in unmodded Factorio.",
+      "updated": "2026-12-17",
+      "category": "PC / Indie Guides",
+      "publisher": "PatchManual",
+      "url": "https://www.patchmanual.com/games/factorio/",
+      "links": [
+        {
+          "label": "Game guides",
+          "url": "https://www.patchmanual.com/games/factorio/"
+        }
+      ]
+    },
+    {
       "name": "Fisch",
       "description": "Learn the fishing loop, compare useful progression rods, and build a repeatable money routine in Fisch.",
-      "updated": "2026-12-11",
+      "updated": "2026-12-15",
       "category": "Roblox Guides",
       "publisher": "PatchManual",
       "url": "https://www.patchmanual.com/games/fisch/",
@@ -178,9 +220,65 @@
       ]
     },
     {
+      "name": "Hades II",
+      "description": "Plan Arcana upgrades, practice the Aspect of Pan, combine Olympian boons and choose which route to take tonight.",
+      "updated": "2026-12-15",
+      "category": "PC / Indie Guides",
+      "publisher": "PatchManual",
+      "url": "https://www.patchmanual.com/games/hades-2/",
+      "links": [
+        {
+          "label": "Game guides",
+          "url": "https://www.patchmanual.com/games/hades-2/"
+        }
+      ]
+    },
+    {
+      "name": "Hollow Knight: Silksong",
+      "description": "Explore Moss Grotto, learn when to Bind, read Moss Mother’s attacks and plan your first map and Tool purchases.",
+      "updated": "2026-12-15",
+      "category": "PC / Indie Guides",
+      "publisher": "PatchManual",
+      "url": "https://www.patchmanual.com/games/hollow-knight-silksong/",
+      "links": [
+        {
+          "label": "Game guides",
+          "url": "https://www.patchmanual.com/games/hollow-knight-silksong/"
+        }
+      ]
+    },
+    {
+      "name": "Monster Hunter Wilds",
+      "description": "Compare three starter weapons, break wounds with Focus Strikes, fit decorations and choose weak points for harder hunts.",
+      "updated": "2026-12-15",
+      "category": "PC / Indie Guides",
+      "publisher": "PatchManual",
+      "url": "https://www.patchmanual.com/games/monster-hunter-wilds/",
+      "links": [
+        {
+          "label": "Game guides",
+          "url": "https://www.patchmanual.com/games/monster-hunter-wilds/"
+        }
+      ]
+    },
+    {
+      "name": "Palworld",
+      "description": "Automate berries, breed Anubis, divide work between Pals and prepare a Ground team for Zoe and Grizzbolt.",
+      "updated": "2026-12-15",
+      "category": "PC / Indie Guides",
+      "publisher": "PatchManual",
+      "url": "https://www.patchmanual.com/games/palworld/",
+      "links": [
+        {
+          "label": "Game guides",
+          "url": "https://www.patchmanual.com/games/palworld/"
+        }
+      ]
+    },
+    {
       "name": "PatchManual Interactive Game Tools",
       "description": "Plan Blox Fruits mastery, compare Fisch catch profits and estimate Grow a Garden crop values with interactive calculators and editable assumptions.",
-      "updated": "2026-12-11",
+      "updated": "2026-12-16",
       "category": "Interactive Tools",
       "publisher": "PatchManual",
       "url": "https://www.patchmanual.com/tools/",
@@ -242,7 +340,7 @@
     {
       "name": "Stardew Valley",
       "description": "Practical Stardew Valley guides for spring crops, Community Center bundles, greenhouse setup and a first fishing trip.",
-      "updated": "2026-12-12",
+      "updated": "2026-12-15",
       "category": "PC / Indie Guides",
       "publisher": "PatchManual",
       "url": "https://www.patchmanual.com/games/stardew-valley/",
@@ -276,6 +374,20 @@
       ]
     },
     {
+      "name": "Subnautica",
+      "description": "Plan your first dives in the original Subnautica, fill an oxygen tank and build the tools needed to repair Lifepod 5.",
+      "updated": "2026-12-17",
+      "category": "PC / Indie Guides",
+      "publisher": "PatchManual",
+      "url": "https://www.patchmanual.com/games/subnautica/",
+      "links": [
+        {
+          "label": "Game guides",
+          "url": "https://www.patchmanual.com/games/subnautica/"
+        }
+      ]
+    },
+    {
       "name": "Terraria",
       "description": "Practical Terraria guides for valid NPC housing, pylon networks, fishing ponds and herb farms, with clear setup and troubleshooting steps.",
       "updated": "2026-12-12",
@@ -290,8 +402,22 @@
       ]
     },
     {
+      "name": "Valheim",
+      "description": "Plan your first trips through the Meadows with three foods and a longer Rested bonus at camp.",
+      "updated": "2026-12-16",
+      "category": "PC / Indie Guides",
+      "publisher": "PatchManual",
+      "url": "https://www.patchmanual.com/games/valheim/",
+      "links": [
+        {
+          "label": "Game guides",
+          "url": "https://www.patchmanual.com/games/valheim/"
+        }
+      ]
+    },
+    {
       "name": "Abyssal Lapidary",
-      "description": "Abyssal Lapidary guides to gems, cutting, tools and workshop life in Fathomholm, with source-backed platform and developer information.",
+      "description": "Learn how to cut gems, choose tools and unlock the faceting table in Abyssal Lapidary. Check PC requirements and the latest console and Switch news.",
       "updated": "2026-12-11",
       "category": "PC / Indie Guides",
       "publisher": "Independent guide",
@@ -382,6 +508,32 @@
       ]
     },
     {
+      "name": "ARK Dragontopia",
+      "description": "Independent ARK Dragontopia guides and source notes for the ARK: Survival Ascended expansion, covering dragons, taming, mechanics and platforms.",
+      "updated": "2026-12-12",
+      "category": "PC / Indie Guides",
+      "publisher": "Independent guide",
+      "url": "https://www.arkdragontopia.site/",
+      "links": [
+        {
+          "label": "Visit guide hub",
+          "url": "https://www.arkdragontopia.site/"
+        },
+        {
+          "label": "Getting started",
+          "url": "https://www.arkdragontopia.site/guide/"
+        },
+        {
+          "label": "Platforms & access",
+          "url": "https://www.arkdragontopia.site/platform/"
+        },
+        {
+          "label": "Game mechanics",
+          "url": "https://www.arkdragontopia.site/mechanics/"
+        }
+      ]
+    },
+    {
       "name": "Attack on Titan 3",
       "description": "Independent Attack on Titan 3 guides and source notes on gameplay, features, release information, Steam and purchasing, with evidence limits clearly stated.",
       "updated": "2026-12-08",
@@ -408,6 +560,28 @@
       ]
     },
     {
+      "name": "BAKUDO",
+      "description": "Explore BAKUDO guides, characters, boss battles and combat mechanics, with official release, demo, Steam and Nintendo Switch 2 information.",
+      "updated": "2026-10-29",
+      "category": "PC / Indie Guides",
+      "publisher": "Independent guide",
+      "url": "https://www.bakudoguide.wiki/",
+      "links": [
+        {
+          "label": "Visit guide hub",
+          "url": "https://www.bakudoguide.wiki/"
+        },
+        {
+          "label": "Getting started",
+          "url": "https://www.bakudoguide.wiki/guide/"
+        },
+        {
+          "label": "Release information",
+          "url": "https://www.bakudoguide.wiki/release/"
+        }
+      ]
+    },
+    {
       "name": "Create Swords",
       "description": "Explore the Create Swords Wiki for Roblox codes, rare metals, sword forging, worker guides, upgrades, and tips to build a profitable sword empire.",
       "updated": "2026-12-03",
@@ -430,24 +604,34 @@
       ]
     },
     {
-      "name": "DokeV",
-      "description": "Explore DokeV by Pearl Abyss: Dokebi creatures, gameplay, release information, platforms and trailers, with clear distinctions between confirmed facts and unknowns.",
-      "updated": "2026-12-10",
-      "category": "PC / Indie Guides",
+      "name": "Dig the Desert",
+      "description": "Dig for buried relics and upgrade your machines in Dig the Desert on Roblox. Check community reports on codes, rewards and how to redeem them.",
+      "updated": "2026-12-16",
+      "category": "Roblox Guides",
       "publisher": "Independent guide",
-      "url": "https://www.dokevguides.wiki/",
+      "url": "https://www.digthedesertguides.wiki/",
       "links": [
         {
           "label": "Visit guide hub",
-          "url": "https://www.dokevguides.wiki/"
+          "url": "https://www.digthedesertguides.wiki/"
         },
         {
-          "label": "Platforms & access",
-          "url": "https://www.dokevguides.wiki/platform/"
-        },
+          "label": "Code checks",
+          "url": "https://www.digthedesertguides.wiki/codes/"
+        }
+      ]
+    },
+    {
+      "name": "Dropnauts",
+      "description": "Learn how Dropnauts works on Steam, from landing your first squad and defending a growing colony to sharing a campaign with up to three friends.",
+      "updated": "2026-12-15",
+      "category": "PC / Indie Guides",
+      "publisher": "Independent guide",
+      "url": "https://www.dropnautsguides.wiki/",
+      "links": [
         {
-          "label": "Release information",
-          "url": "https://www.dokevguides.wiki/release/"
+          "label": "Visit guide hub",
+          "url": "https://www.dropnautsguides.wiki/"
         }
       ]
     },
@@ -526,6 +710,24 @@
       ]
     },
     {
+      "name": "Half Punch",
+      "description": "Find the official Half Punch Roblox experience by The Big G Studio, distinguish it from the Steam namesake, and read our source-backed game overview.",
+      "updated": "2026-12-12",
+      "category": "Roblox Guides",
+      "publisher": "Independent guide",
+      "url": "https://www.halfpunchguides.wiki/",
+      "links": [
+        {
+          "label": "Visit guide hub",
+          "url": "https://www.halfpunchguides.wiki/"
+        },
+        {
+          "label": "Platforms & access",
+          "url": "https://www.halfpunchguides.wiki/platform/"
+        }
+      ]
+    },
+    {
       "name": "I Am Cat Vacation",
       "description": "Explore I Am Cat Vacation with VR platform guides, PS5 headset requirements, Steam release status and a look at the beach adventure trailer.",
       "updated": "2026-12-10",
@@ -566,20 +768,38 @@
       ]
     },
     {
-      "name": "Night Camp",
-      "description": "Explore the Night Camp Wiki for Fire Mage build planning, classes, the world map and official app links. Start with the guide that fits your next step.",
-      "updated": "2026-11-22",
-      "category": "PC / Indie Guides",
+      "name": "MootSpace",
+      "description": "Learn how to earn Skybux, furnish your Brooklyn studio and use the retro PC in MootSpace on Roblox.",
+      "updated": "2026-12-15",
+      "category": "Roblox Guides",
       "publisher": "Independent guide",
-      "url": "https://www.nightcampguides.wiki/",
+      "url": "https://www.mootspace.wiki/",
       "links": [
         {
           "label": "Visit guide hub",
-          "url": "https://www.nightcampguides.wiki/"
+          "url": "https://www.mootspace.wiki/"
         },
         {
-          "label": "Getting started",
-          "url": "https://www.nightcampguides.wiki/guide/"
+          "label": "Platforms & access",
+          "url": "https://www.mootspace.wiki/platform/"
+        }
+      ]
+    },
+    {
+      "name": "Ninja Civilization",
+      "description": "In Ninja Civilization on Roblox, you can found a village or join one built by other players. Learn how resources, clans and elemental jutsu shape your first life.",
+      "updated": "2026-12-14",
+      "category": "Roblox Guides",
+      "publisher": "Independent guide",
+      "url": "https://www.ninjacivilizationguides.wiki/",
+      "links": [
+        {
+          "label": "Visit guide hub",
+          "url": "https://www.ninjacivilizationguides.wiki/"
+        },
+        {
+          "label": "Platforms & access",
+          "url": "https://www.ninjacivilizationguides.wiki/platform/"
         }
       ]
     },
@@ -643,7 +863,7 @@
     },
     {
       "name": "Road to Area 51",
-      "description": "Explore Road to Area 51 on Roblox with guides to getting started and finding code information, with source notes and links to the official game.",
+      "description": "Find Road to Area 51 codes, redeem them in the Roblox shop and plan your first 51-mile trip with up to four players per truck. Learn where to loot and refuel.",
       "updated": "2026-12-08",
       "category": "Roblox Guides",
       "publisher": "Independent guide",
@@ -664,38 +884,20 @@
       ]
     },
     {
-      "name": "SCRAPSCRAP",
-      "description": "SCRAPSCRAP Wiki & Guide for Scrap Scrap: find the documented trinkets, check Last Trinket limits and follow the No Reboot route without changing your save plan.",
-      "updated": "2026-12-04",
-      "category": "PC / Indie Guides",
+      "name": "Shinobi Origins",
+      "description": "Check Shinobi Origins codes for Roblox, see when the list was last reviewed and find out where to follow Anime Core Studio’s announcements on Discord.",
+      "updated": "2026-12-15",
+      "category": "Roblox Guides",
       "publisher": "Independent guide",
-      "url": "https://www.scrapscrapguides.wiki/",
+      "url": "https://www.shinobioriginsguide.wiki/",
       "links": [
         {
           "label": "Visit guide hub",
-          "url": "https://www.scrapscrapguides.wiki/"
+          "url": "https://www.shinobioriginsguide.wiki/"
         },
         {
-          "label": "Getting started",
-          "url": "https://www.scrapscrapguides.wiki/guide/"
-        }
-      ]
-    },
-    {
-      "name": "Sheru Bhai Life Simulator",
-      "description": "Explore Sheru Bhai Life Simulator with official download links, gameplay guides, luxury cars, controls, the royal mansion, update news and helpful tips.",
-      "updated": "2026-11-25",
-      "category": "PC / Indie Guides",
-      "publisher": "Independent guide",
-      "url": "https://www.sherubhailifesimulatorguides.wiki/",
-      "links": [
-        {
-          "label": "Visit guide hub",
-          "url": "https://www.sherubhailifesimulatorguides.wiki/"
-        },
-        {
-          "label": "Getting started",
-          "url": "https://www.sherubhailifesimulatorguides.wiki/guide/"
+          "label": "Code checks",
+          "url": "https://www.shinobioriginsguide.wiki/codes/"
         }
       ]
     },
@@ -722,6 +924,28 @@
       ]
     },
     {
+      "name": "TankRat",
+      "description": "Explore TankRat guides, Steam information, release updates, multiplayer source notes, and developer and branding references.",
+      "updated": "2026-12-11",
+      "category": "PC / Indie Guides",
+      "publisher": "Independent guide",
+      "url": "https://www.tankratguides.wiki/",
+      "links": [
+        {
+          "label": "Visit guide hub",
+          "url": "https://www.tankratguides.wiki/"
+        },
+        {
+          "label": "Platforms & access",
+          "url": "https://www.tankratguides.wiki/platform/"
+        },
+        {
+          "label": "Release information",
+          "url": "https://www.tankratguides.wiki/release/"
+        }
+      ]
+    },
+    {
       "name": "TROLLHEIM: GNOMES",
       "description": "Explore TROLLHEIM: GNOMES guides for survival, crafting, treehouse building, mythical Vasen, co-op play, playtest access, release news, and beginner tips.",
       "updated": "2026-11-15",
@@ -736,6 +960,28 @@
         {
           "label": "Getting started",
           "url": "https://www.trollheimgnomesguides.wiki/guide/"
+        }
+      ]
+    },
+    {
+      "name": "Untangle The Internet",
+      "description": "Check the planned Steam release date and Windows system requirements for Untangle The Internet. Try the free demo solo or play online with up to five friends.",
+      "updated": "2026-12-13",
+      "category": "PC / Indie Guides",
+      "publisher": "Independent guide",
+      "url": "https://www.untangletheinternetguides.wiki/",
+      "links": [
+        {
+          "label": "Visit guide hub",
+          "url": "https://www.untangletheinternetguides.wiki/"
+        },
+        {
+          "label": "Platforms & access",
+          "url": "https://www.untangletheinternetguides.wiki/platform/"
+        },
+        {
+          "label": "Release information",
+          "url": "https://www.untangletheinternetguides.wiki/release/"
         }
       ]
     },
