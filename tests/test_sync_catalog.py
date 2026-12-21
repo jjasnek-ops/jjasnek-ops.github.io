@@ -5,6 +5,7 @@ from pathlib import Path
 import tempfile
 import unittest
 from unittest import mock
+import urllib.error
 import xml.etree.ElementTree as ET
 
 spec = importlib.util.spec_from_file_location("sync_catalog", Path(__file__).parents[1] / "scripts" / "sync_catalog.py")
@@ -35,13 +36,116 @@ class CatalogTests(unittest.TestCase):
             with self.subTest(tier=tier, status=status):
                 self.queue['sites'][0]['tier'] = tier
                 self.registry[0]['status'] = status
-                expected = 1 if tier in ('S', 'A') and status == 'online' else 0
+                expected = 1 if status == 'online' else 0
                 self.assertEqual(len(sync.select_sites(self.queue, self.registry)), expected)
         self.assertEqual(sync.select_sites(self.queue, []), [])
 
-    def test_queue_offline_overrides_registry(self):
-        self.queue['sites'][0]['status'] = 'offline'
-        self.assertEqual(sync.select_sites(self.queue, self.registry), [])
+    def test_new_online_sites_without_queue_entries(self):
+        self.queue['sites'] = []
+        self.assertEqual(sync.select_sites(self.queue, self.registry), self.registry)
+        for status in ('offline', 'archived', 'unknown', None):
+            with self.subTest(status=status):
+                self.registry[0]['status'] = status
+                self.assertEqual(sync.select_sites(self.queue, self.registry), [])
+
+    def test_queue_non_online_overrides_registry(self):
+        for status in ('offline', 'archived', 'unknown', None):
+            with self.subTest(status=status):
+                self.queue['sites'][0].update(domain='www.example.org', status=status)
+                self.assertEqual(sync.select_sites(self.queue, self.registry), [])
+
+    def test_patchmanual_excluded_from_independent_sites(self):
+        self.registry.append({'domain': 'www.patchmanual.com', 'status': 'online'})
+        self.assertEqual(sync.select_sites(self.queue, self.registry), self.registry[:1])
+        self.assertEqual(len(self.catalog()['entries']), 3)
+
+    def inspect_sitemaps(self, sources):
+        def fetch(url):
+            value = sources[url]
+            if isinstance(value, Exception):
+                raise value
+            return value, url
+        with mock.patch.object(sync, 'fetch', side_effect=fetch) as fetched:
+            result = sync.inspect_site('example.org')
+        return result, fetched
+
+    def test_urlset_metadata_and_page_locations(self):
+        result, _ = self.inspect_sitemaps({
+            'https://example.org/': '<meta name="description" content="Public guide">Roblox',
+            'https://example.org/sitemap.xml': '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"><url><loc>https://example.org/guide/</loc></url></urlset>'})
+        self.assertEqual(result['description'], 'Public guide')
+        self.assertTrue(result['roblox'])
+        self.assertEqual(result['locations'], ['https://example.org/guide/'])
+
+    def test_sitemapindex_fetches_children_and_deduplicates_pages(self):
+        result, fetched = self.inspect_sitemaps({
+            'https://example.org/': '',
+            'https://example.org/sitemap.xml': '<sitemapindex xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"><sitemap><loc>https://www.example.org/pages.xml</loc></sitemap><sitemap><loc>https://example.org/nested.xml</loc></sitemap></sitemapindex>',
+            'https://www.example.org/pages.xml': '<urlset><url><loc>https://www.example.org/guide/</loc></url></urlset>',
+            'https://example.org/nested.xml': '<sitemapindex><sitemap><loc>https://www.example.org/pages.xml</loc></sitemap><sitemap><loc>https://example.org/more.xml</loc></sitemap></sitemapindex>',
+            'https://example.org/more.xml': '<urlset><url><loc>https://www.example.org/guide/</loc></url><url><loc>https://example.org/codes/</loc></url></urlset>'})
+        self.assertEqual(result['locations'], ['https://example.org/codes/', 'https://www.example.org/guide/'])
+        self.assertEqual(fetched.call_count, 5)
+
+    def test_sitemap_404_falls_back_to_sitemap_index(self):
+        for document, children in (
+                ('<urlset><url><loc>https://example.org/guide/</loc></url></urlset>', {}),
+                ('<sitemapindex><sitemap><loc>https://example.org/pages.xml</loc></sitemap></sitemapindex>',
+                 {'https://example.org/pages.xml': '<urlset><url><loc>https://example.org/guide/</loc></url></urlset>'})):
+            with self.subTest(document=document):
+                result, fetched = self.inspect_sitemaps({
+                    'https://example.org/': '',
+                    'https://example.org/sitemap.xml': urllib.error.HTTPError('https://example.org/sitemap.xml', 404, 'Not found', {}, None),
+                    'https://example.org/sitemap-index.xml': document, **children})
+                self.assertEqual(result['locations'], ['https://example.org/guide/'])
+                self.assertIn(mock.call('https://example.org/sitemap-index.xml'), fetched.call_args_list)
+
+    def test_sitemap_failures_do_not_trigger_fallback(self):
+        for failure in (urllib.error.HTTPError('https://example.org/sitemap.xml', 503, 'Unavailable', {}, None),
+                        OSError('unavailable')):
+            with self.subTest(failure=type(failure).__name__), self.assertRaises(OSError):
+                self.inspect_sitemaps({'https://example.org/': '', 'https://example.org/sitemap.xml': failure})
+
+    def test_sitemap_children_fail_closed(self):
+        for child in (OSError('unavailable'), '<html/>', '<broken'):
+            with self.subTest(child=child), self.assertRaises((OSError, ValueError, ET.ParseError)):
+                self.inspect_sitemaps({
+                    'https://example.org/': '',
+                    'https://example.org/sitemap.xml': '<sitemapindex><sitemap><loc>https://example.org/pages.xml</loc></sitemap></sitemapindex>',
+                    'https://example.org/pages.xml': child})
+
+    def test_sitemap_urls_must_be_public_and_same_domain(self):
+        for kind, row in (('urlset', 'url'), ('sitemapindex', 'sitemap')):
+            for location in ('https://other.org/pages.xml', 'http://example.org/',
+                             'https://example.org/?key=value', 'https://example.org/' + 'root/private'):
+                with self.subTest(kind=kind, location=location), self.assertRaises(ValueError):
+                    self.inspect_sitemaps({
+                        'https://example.org/': '',
+                        'https://example.org/sitemap.xml': f'<{kind}><{row}><loc>{location}</loc></{row}></{kind}>'})
+
+    def test_cyclic_sitemap_index_rejected(self):
+        with self.assertRaisesRegex(ValueError, 'Cyclic'):
+            self.inspect_sitemaps({
+                'https://example.org/': '',
+                'https://example.org/sitemap.xml': '<sitemapindex><sitemap><loc>https://example.org/sitemap.xml</loc></sitemap></sitemapindex>'})
+
+    def test_main_source_failure_preserves_existing_public_files(self):
+        with tempfile.TemporaryDirectory() as folder:
+            root = Path(folder)
+            reports = root / '2026-12-21'
+            reports.mkdir()
+            (reports / 'retention-queue.json').write_text(json.dumps(self.queue))
+            (root / 'games.json').write_text(json.dumps(self.games))
+            (root / 'sites.json').write_text(json.dumps(self.registry))
+            for name in sync.PUBLIC_FILES:
+                (root / name).write_text('existing public output')
+            argv = ['sync_catalog.py', '--games', str(root / 'games.json'), '--reports', folder,
+                    '--sites', str(root / 'sites.json'), '--output', folder]
+            with mock.patch('sys.argv', argv), mock.patch.object(sync, 'fetch', side_effect=OSError('unavailable')):
+                with self.assertRaises(OSError):
+                    sync.main()
+            for name in sync.PUBLIC_FILES:
+                self.assertEqual((root / name).read_text(), 'existing public output')
 
     def test_latest_report_uses_date_not_mtime(self):
         with tempfile.TemporaryDirectory() as folder:

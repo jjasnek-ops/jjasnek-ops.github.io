@@ -14,6 +14,7 @@ import os
 from pathlib import Path
 import re
 import sys
+import urllib.error
 import urllib.parse
 import urllib.request
 import xml.etree.ElementTree as ET
@@ -74,19 +75,12 @@ def latest_queue(reports):
 
 
 def select_sites(queue, registry):
-    """Intersect current eligible tiers with the current online registry."""
-    by_domain = {domain_name(row["domain"]): row for row in registry}
-    selected = {}
-    for row in queue["sites"]:
-        if row.get("tier") not in ("S", "A"):
-            continue
-        domain = domain_name(row["domain"])
-        site = by_domain.get(domain)
-        if site is None or site.get("status") != "online":
-            continue
-        if row.get("status", "online") != "online":
-            continue
-        selected[domain] = site
+    """Use all online registry sites, respecting explicit queue exclusions."""
+    excluded = {domain_name(row["domain"]) for row in queue["sites"]
+                if "status" in row and row["status"] != "online"}
+    selected = {domain_name(site["domain"]): site for site in registry
+                if site.get("status") == "online"
+                and domain_name(site["domain"]) not in excluded | {"patchmanual.com"}}
     return [selected[key] for key in sorted(selected)]
 
 
@@ -117,18 +111,46 @@ def inspect_site(domain):
     body, url = fetch("https://" + domain + "/")
     parser = PageMetadata()
     parser.feed(body)
-    sitemap, _ = fetch(urllib.parse.urljoin(url, "sitemap.xml"))
-    root = ET.fromstring(sitemap)
     locations = []
-    for node in root.iter():
-        if node.tag.rsplit("}", 1)[-1] == "loc" and node.text:
-            try:
-                locations.append(public_url(node.text.strip(), domain))
-            except ValueError:
+    visited, active = set(), set()
+
+    def read_sitemap(sitemap_url, document=None):
+        public_url(sitemap_url, domain)
+        if sitemap_url in active:
+            raise ValueError("Cyclic public sitemap index")
+        if sitemap_url in visited:
+            return
+        active.add(sitemap_url)
+        if document is None:
+            document, _ = fetch(sitemap_url)
+        root = ET.fromstring(document)
+        kind = root.tag.rsplit("}", 1)[-1]
+        if kind not in ("urlset", "sitemapindex"):
+            raise ValueError("Expected a public page sitemap or sitemap index")
+        row_tag = "url" if kind == "urlset" else "sitemap"
+        for row in root:
+            if row.tag.rsplit("}", 1)[-1] != row_tag:
                 continue
-    # A sitemap index is not a page catalog; reject rather than invent routes.
-    if root.tag.rsplit("}", 1)[-1] != "urlset":
-        raise ValueError("Expected a public page sitemap")
+            for node in row:
+                if node.tag.rsplit("}", 1)[-1] != "loc" or not node.text:
+                    continue
+                location = public_url(node.text.strip(), domain)
+                if kind == "sitemapindex":
+                    read_sitemap(location)
+                else:
+                    locations.append(location)
+        active.remove(sitemap_url)
+        visited.add(sitemap_url)
+
+    sitemap_url = urllib.parse.urljoin(url, "/sitemap.xml")
+    try:
+        sitemap, _ = fetch(sitemap_url)
+    except urllib.error.HTTPError as error:
+        if error.code != 404:
+            raise
+        sitemap_url = urllib.parse.urljoin(url, "/sitemap-index.xml")
+        sitemap, _ = fetch(sitemap_url)
+    read_sitemap(sitemap_url, sitemap)
     platforms = {}
     if domain_name(domain) == "patchmanual.com":
         game_urls = [location for location in locations
@@ -300,7 +322,7 @@ def render_readme(catalog):
                   "git config --local catalog.sites SOURCE_SITE_REGISTRY_JSON",
                   "bash scripts/run_sync.sh", "```", "",
                   "The generator also accepts `--games`, `--reports`, `--sites`, and `--output`, or the environment variables `GAME_CATALOG_SOURCE`, `RETENTION_REPORTS_DIR`, and `SITE_REGISTRY_SOURCE`.", "",
-                  "Only currently eligible, online sites are included. Public descriptions and guide routes are read from each site's homepage and sitemap. An unavailable source aborts generation without overwriting the existing directory. No traffic metrics or source records are published.", "",
+                  "All online registry sites are included regardless of tier, except explicit non-online queue overrides. PatchManual is featured separately as the hub, game sections and tools. Public descriptions and guide routes are read from each site's homepage and sitemap, including sitemap indexes. An unavailable source aborts generation without overwriting the existing directory. No traffic metrics or source records are published.", "",
                   "The runner locks concurrent runs, validates the generator, and commits only changed public output files. It retries an unpushed main commit on a later run. Schedule it with your preferred local scheduler; this repository creates no scheduled jobs.", "",
                   "Run `python3 -m unittest discover -s tests -v` for the unit tests. The catalog is generated deterministically; unchanged inputs produce unchanged output.", "",
                   "## License", "", "MIT License", "", "Copyright (c) 2026 jjasnek-ops", "",
