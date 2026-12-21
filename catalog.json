@@ -2,7 +2,7 @@
   "schema_version": 1,
   "title": "Open Game Guides & Patch Directory",
   "url": "https://jjasnek-ops.github.io/",
-  "updated": "2026-12-20",
+  "updated": "2026-12-21",
   "featured_hub": {
     "name": "PatchManual",
     "url": "https://www.patchmanual.com/",
@@ -452,6 +452,28 @@
       ]
     },
     {
+      "name": "8 Bit Tower Defense",
+      "description": "Eight practical 8 Bit Tower Defense guides: codes, Roblox, community, early waves, unit roles, resources, maps and co-op, plus a wave-prep checklist.",
+      "updated": "2026-11-16",
+      "category": "Roblox Guides",
+      "publisher": "Independent guide",
+      "url": "https://www.8bittowerdefenseguides.wiki/",
+      "links": [
+        {
+          "label": "Visit guide hub",
+          "url": "https://www.8bittowerdefenseguides.wiki/"
+        },
+        {
+          "label": "Getting started",
+          "url": "https://www.8bittowerdefenseguides.wiki/guide/"
+        },
+        {
+          "label": "Code checks",
+          "url": "https://www.8bittowerdefenseguides.wiki/codes/"
+        }
+      ]
+    },
+    {
       "name": "Abyssal Lapidary",
       "description": "Learn how to cut gems, choose tools and unlock the faceting table in Abyssal Lapidary. Check PC requirements and the latest console and Switch news.",
       "updated": "2026-12-11",
@@ -470,6 +492,32 @@
         {
           "label": "Platforms & access",
           "url": "https://www.abyssallapidaryguides.wiki/platform/"
+        }
+      ]
+    },
+    {
+      "name": "AetherCycle",
+      "description": "Explore AetherCycle with guides to first-person combat, character progression, loot, online co-op, Steam and Early Access.",
+      "updated": "2026-12-06",
+      "category": "PC / Indie Guides",
+      "publisher": "Independent guide",
+      "url": "https://www.aethercycleguides.wiki/",
+      "links": [
+        {
+          "label": "Visit guide hub",
+          "url": "https://www.aethercycleguides.wiki/"
+        },
+        {
+          "label": "Getting started",
+          "url": "https://www.aethercycleguides.wiki/guide/"
+        },
+        {
+          "label": "Platforms & access",
+          "url": "https://www.aethercycleguides.wiki/platform/"
+        },
+        {
+          "label": "Release information",
+          "url": "https://www.aethercycleguides.wiki/release/"
         }
       ]
     },
@@ -541,7 +589,7 @@
     },
     {
       "name": "ANIMEMON",
-      "description": "ANIMEMON Roblox wiki: beginner walkthrough, Animondex, starters, team tiers, evolution, items, leveling and rare hunting, with clearly marked verification.",
+      "description": "ANIMEMON Wiki for Roblox: check codes status, compare starters, explore the Animondex, evolutions, tier list and routes. Plan your next capture and training run.",
       "updated": "2026-12-02",
       "category": "Roblox Guides",
       "publisher": "Independent guide",
@@ -558,6 +606,28 @@
         {
           "label": "Code checks",
           "url": "https://www.animemonguides.wiki/codes/"
+        }
+      ]
+    },
+    {
+      "name": "Arcane 101",
+      "description": "Explore Arcane 101 codes and guides to its magic schools, spells, deck building, bosses and more in this Roblox turn-based RPG.",
+      "updated": "2026-11-15",
+      "category": "Roblox Guides",
+      "publisher": "Independent guide",
+      "url": "https://www.arcane101guides.wiki/",
+      "links": [
+        {
+          "label": "Visit guide hub",
+          "url": "https://www.arcane101guides.wiki/"
+        },
+        {
+          "label": "Getting started",
+          "url": "https://www.arcane101guides.wiki/guide/"
+        },
+        {
+          "label": "Code checks",
+          "url": "https://www.arcane101guides.wiki/codes/"
         }
       ]
     },
@@ -610,6 +680,28 @@
       ]
     },
     {
+      "name": "Astellia 2",
+      "description": "Astellia 2 guides for classes, Astel companions, official downloads, launch rewards and beginner help on PC and Android.",
+      "updated": "2026-11-06",
+      "category": "PC / Indie Guides",
+      "publisher": "Independent guide",
+      "url": "https://www.astellia2guides.wiki/",
+      "links": [
+        {
+          "label": "Visit guide hub",
+          "url": "https://www.astellia2guides.wiki/"
+        },
+        {
+          "label": "Getting started",
+          "url": "https://www.astellia2guides.wiki/guide/"
+        },
+        {
+          "label": "Release information",
+          "url": "https://www.astellia2guides.wiki/release/"
+        }
+      ]
+    },
+    {
       "name": "Attack on Titan 3",
       "description": "Independent Attack on Titan 3 guides and source notes on gameplay, features, release information, Steam and purchasing, with evidence limits clearly stated.",
       "updated": "2026-12-08",
@@ -636,6 +728,120 @@
       ]
     },
     {
+      "name": "BAKUDO",
+      "description": "Explore BAKUDO guides, characters, boss battles and combat mechanics, with official release, demo, Steam and Nintendo Switch 2 information.",
+      "updated": "2026-10-29",
+      "category": "PC / Indie Guides",
+      "publisher": "Independent guide",
+      "url": "https://www.bakudoguide.wiki/",
+      "links": [
+        {
+          "label": "Visit guide hub",
+          "url": "https://www.bakudoguide.wiki/"
+        },
+        {
+          "label": "Getting started",
+          "url": "https://www.bakudoguide.wiki/guide/"
+        },
+        {
+          "label": "Release information",
+          "url": "https://www.bakudoguide.wiki/release/"
+        }
+      ]
+    },
+    {
+      "name": "Broodwing",
+      "description": "Explore Broodwing Wiki for bird survival tips, nesting and egg hatching guides, hunting strategies, bird types, family roleplay help, codes and game updates.",
+      "updated": "2026-11-01",
+      "category": "Roblox Guides",
+      "publisher": "Independent guide",
+      "url": "https://www.broodwingguides.wiki/",
+      "links": [
+        {
+          "label": "Visit guide hub",
+          "url": "https://www.broodwingguides.wiki/"
+        },
+        {
+          "label": "Getting started",
+          "url": "https://www.broodwingguides.wiki/guide/"
+        },
+        {
+          "label": "Code checks",
+          "url": "https://www.broodwingguides.wiki/codes/"
+        },
+        {
+          "label": "Updates",
+          "url": "https://www.broodwingguides.wiki/updates/"
+        }
+      ]
+    },
+    {
+      "name": "Brotato Primal Dread",
+      "description": "Explore Brotato Primal Dread with guides to characters, weapons, items, Evolution paths, jungle encounters and survival builds.",
+      "updated": "2026-11-04",
+      "category": "PC / Indie Guides",
+      "publisher": "Independent guide",
+      "url": "https://www.brotatoprimaldreadguides.wiki/",
+      "links": [
+        {
+          "label": "Visit guide hub",
+          "url": "https://www.brotatoprimaldreadguides.wiki/"
+        },
+        {
+          "label": "Getting started",
+          "url": "https://www.brotatoprimaldreadguides.wiki/guide/"
+        },
+        {
+          "label": "Release information",
+          "url": "https://www.brotatoprimaldreadguides.wiki/release/"
+        }
+      ]
+    },
+    {
+      "name": "Build a Bakery",
+      "description": "Explore Build a Bakery on Roblox with guides to animal helpers, display case upgrades, patio expansion, recipe progression and documented game updates.",
+      "updated": "2026-12-21",
+      "category": "Roblox Guides",
+      "publisher": "Independent guide",
+      "url": "https://www.build-a-bakery.site/",
+      "links": [
+        {
+          "label": "Visit guide hub",
+          "url": "https://www.build-a-bakery.site/"
+        },
+        {
+          "label": "Getting started",
+          "url": "https://www.build-a-bakery.site/guide/"
+        },
+        {
+          "label": "Platforms & access",
+          "url": "https://www.build-a-bakery.site/platform/"
+        }
+      ]
+    },
+    {
+      "name": "Catch a Plane",
+      "description": "Explore Catch a Plane Roblox codes, the best gloves, gear boxes, strength training tips, plane-catching strategies, trophies, and worlds in one handy guide.",
+      "updated": "2026-10-26",
+      "category": "Roblox Guides",
+      "publisher": "Independent guide",
+      "url": "https://www.catchaplaneguides.wiki/",
+      "links": [
+        {
+          "label": "Visit guide hub",
+          "url": "https://www.catchaplaneguides.wiki/"
+        },
+        {
+          "label": "Getting started",
+          "url": "https://www.catchaplaneguides.wiki/guide/"
+        },
+        {
+          "label": "Code checks",
+          "url": "https://www.catchaplaneguides.wiki/codes/"
+        }
+      ]
+    },
+    {
       "name": "Chop a Tree and Grow an Egg",
       "description": "Find active codes, compare fruit mutations before feeding eggs, and plan chocolate farming and Christmas Shop purchases with focused guides.",
       "updated": "2026-12-20",
@@ -658,6 +864,130 @@
       ]
     },
     {
+      "name": "Closing Shift",
+      "description": "Closing Shift Roblox codes and wiki: escape objectives, four keys, elevator codes, animatronics, and voice chat in DoggyTroug’s horror game.",
+      "updated": "2026-11-08",
+      "category": "Roblox Guides",
+      "publisher": "Independent guide",
+      "url": "https://www.closingshift.site/",
+      "links": [
+        {
+          "label": "Visit guide hub",
+          "url": "https://www.closingshift.site/"
+        },
+        {
+          "label": "Getting started",
+          "url": "https://www.closingshift.site/guide/"
+        },
+        {
+          "label": "Code checks",
+          "url": "https://www.closingshift.site/codes/"
+        }
+      ]
+    },
+    {
+      "name": "Create Swords",
+      "description": "Explore the Create Swords Wiki for Roblox codes, rare metals, sword forging, worker guides, upgrades, and tips to build a profitable sword empire.",
+      "updated": "2026-12-03",
+      "category": "Roblox Guides",
+      "publisher": "Independent guide",
+      "url": "https://www.createswordsguides.wiki/",
+      "links": [
+        {
+          "label": "Visit guide hub",
+          "url": "https://www.createswordsguides.wiki/"
+        },
+        {
+          "label": "Getting started",
+          "url": "https://www.createswordsguides.wiki/guide/"
+        },
+        {
+          "label": "Code checks",
+          "url": "https://www.createswordsguides.wiki/codes/"
+        }
+      ]
+    },
+    {
+      "name": "Croc 2 Kingdom of the Gobbos",
+      "description": "Explore the Croc 2 Kingdom of the Gobbos wiki with a full walkthrough, all levels, boss guides, collectibles, hidden secrets, and tips for the 2026 remaster.",
+      "updated": "2026-10-31",
+      "category": "PC / Indie Guides",
+      "publisher": "Independent guide",
+      "url": "https://www.croc2kingdomofthegobbosguides.wiki/",
+      "links": [
+        {
+          "label": "Visit guide hub",
+          "url": "https://www.croc2kingdomofthegobbosguides.wiki/"
+        },
+        {
+          "label": "Getting started",
+          "url": "https://www.croc2kingdomofthegobbosguides.wiki/guide/"
+        },
+        {
+          "label": "Release information",
+          "url": "https://www.croc2kingdomofthegobbosguides.wiki/release/"
+        }
+      ]
+    },
+    {
+      "name": "Cucina Stellata",
+      "description": "Find Cucina Stellata cooking guides, Italian recipes, hidden keys, secret letters, achievements, endings, and walkthroughs for this horror adventure.",
+      "updated": "2026-10-30",
+      "category": "PC / Indie Guides",
+      "publisher": "Independent guide",
+      "url": "https://www.cucinastellataguide.wiki/",
+      "links": [
+        {
+          "label": "Visit guide hub",
+          "url": "https://www.cucinastellataguide.wiki/"
+        },
+        {
+          "label": "Getting started",
+          "url": "https://www.cucinastellataguide.wiki/guide/"
+        }
+      ]
+    },
+    {
+      "name": "Demon Tides",
+      "description": "Explore Demon Tides with detailed walkthroughs, talisman locations, gear collectibles, outfits, movement tips, hidden secrets, and achievement guides.",
+      "updated": "2026-11-28",
+      "category": "PC / Indie Guides",
+      "publisher": "Independent guide",
+      "url": "https://www.demontidesguides.wiki/",
+      "links": [
+        {
+          "label": "Visit guide hub",
+          "url": "https://www.demontidesguides.wiki/"
+        },
+        {
+          "label": "Getting started",
+          "url": "https://www.demontidesguides.wiki/guide/"
+        },
+        {
+          "label": "Updates",
+          "url": "https://www.demontidesguides.wiki/updates/"
+        }
+      ]
+    },
+    {
+      "name": "Destroy The Moon",
+      "description": "Eight sourced Destroy The Moon guides covering survival, builds, progression, PC setup, and Steam updates, plus a free interactive run checklist.",
+      "updated": "2026-11-24",
+      "category": "PC / Indie Guides",
+      "publisher": "Independent guide",
+      "url": "https://www.destroythemoonguides.wiki/",
+      "links": [
+        {
+          "label": "Visit guide hub",
+          "url": "https://www.destroythemoonguides.wiki/"
+        },
+        {
+          "label": "Getting started",
+          "url": "https://www.destroythemoonguides.wiki/guide/"
+        }
+      ]
+    },
+    {
       "name": "Dig the Desert",
       "description": "Practical Dig the Desert guides for progression, tools, relics, selling, boosts and Roblox troubleshooting, with dated sources and clear verification limits.",
       "updated": "2026-12-16",
@@ -676,6 +1006,50 @@
         {
           "label": "Code checks",
           "url": "https://www.digthedesertguides.wiki/codes/"
+        }
+      ]
+    },
+    {
+      "name": "Digimon Alysion",
+      "description": "Explore Digimon Alysion decks, cards, beginner guides, battle rules and release updates for the mobile trading card game.",
+      "updated": "2026-10-29",
+      "category": "PC / Indie Guides",
+      "publisher": "Independent guide",
+      "url": "https://www.digimonalysionguide.wiki/",
+      "links": [
+        {
+          "label": "Visit guide hub",
+          "url": "https://www.digimonalysionguide.wiki/"
+        },
+        {
+          "label": "Getting started",
+          "url": "https://www.digimonalysionguide.wiki/guide/"
+        },
+        {
+          "label": "Release information",
+          "url": "https://www.digimonalysionguide.wiki/release/"
+        }
+      ]
+    },
+    {
+      "name": "DokeV",
+      "description": "Eight sourced DokeV guides on release status, Dokebi, characters, gameplay and platforms, plus a saved launch-verification checklist. Independent and unofficial.",
+      "updated": "2026-12-10",
+      "category": "PC / Indie Guides",
+      "publisher": "Independent guide",
+      "url": "https://www.dokevguides.wiki/",
+      "links": [
+        {
+          "label": "Visit guide hub",
+          "url": "https://www.dokevguides.wiki/"
+        },
+        {
+          "label": "Platforms & access",
+          "url": "https://www.dokevguides.wiki/platform/"
+        },
+        {
+          "label": "Release information",
+          "url": "https://www.dokevguides.wiki/release/"
         }
       ]
     },
@@ -703,7 +1077,7 @@
     },
     {
       "name": "Drunken Goddess Reflux",
-      "description": "Drunken Goddess Reflux guides to drinking roulette, cards, Femme Soule, release information and music. An independent companion for the Steam PC game.",
+      "description": "Drunken Goddess Reflux guides: cards and duel rules, 11 endings with spoiler warnings, Femme Soule (Femme Soul), and the official soundtrack (OST).",
       "updated": "2026-12-09",
       "category": "PC / Indie Guides",
       "publisher": "Independent guide",
@@ -720,6 +1094,488 @@
         {
           "label": "Release information",
           "url": "https://www.drunkengoddessreflux.site/release/"
+        }
+      ]
+    },
+    {
+      "name": "Dumpster Gang",
+      "description": "11 Dumpster Gang guides: co-op tactics, PC requirements, Steam fixes, hats, prices and verified release updates. Prepare with a saved 1–4 player checklist.",
+      "updated": "2026-12-11",
+      "category": "PC / Indie Guides",
+      "publisher": "Independent guide",
+      "url": "https://www.dumpstergangguide.wiki/",
+      "links": [
+        {
+          "label": "Visit guide hub",
+          "url": "https://www.dumpstergangguide.wiki/"
+        },
+        {
+          "label": "Getting started",
+          "url": "https://www.dumpstergangguide.wiki/guide/"
+        },
+        {
+          "label": "Platforms & access",
+          "url": "https://www.dumpstergangguide.wiki/platform/"
+        },
+        {
+          "label": "Release information",
+          "url": "https://www.dumpstergangguide.wiki/release/"
+        }
+      ]
+    },
+    {
+      "name": "Ebbtide",
+      "description": "Source-checked Ebbtide guides for ProjectAlive’s upcoming strategy game: release status, gameplay previews, units, base building and system requirements.",
+      "updated": "2026-10-23",
+      "category": "PC / Indie Guides",
+      "publisher": "Independent guide",
+      "url": "https://www.ebbtideguides.wiki/",
+      "links": [
+        {
+          "label": "Visit guide hub",
+          "url": "https://www.ebbtideguides.wiki/"
+        },
+        {
+          "label": "Getting started",
+          "url": "https://www.ebbtideguides.wiki/guide/"
+        },
+        {
+          "label": "Release information",
+          "url": "https://www.ebbtideguides.wiki/release/"
+        }
+      ]
+    },
+    {
+      "name": "Echoranch",
+      "description": "Source-backed Echoranch guides for ranch building, creatures, solo play, Steam release status and PC requirements, with a saved ranch checklist.",
+      "updated": "2026-12-07",
+      "category": "PC / Indie Guides",
+      "publisher": "Independent guide",
+      "url": "https://www.echoranchguides.wiki/",
+      "links": [
+        {
+          "label": "Visit guide hub",
+          "url": "https://www.echoranchguides.wiki/"
+        },
+        {
+          "label": "Platforms & access",
+          "url": "https://www.echoranchguides.wiki/platform/"
+        }
+      ]
+    },
+    {
+      "name": "ELEONS",
+      "description": "ELEONS Roblox beta guides: first-hour help, companion behavior, habitats, controls, codes status, official links and practical planning tools.",
+      "updated": "2026-12-21",
+      "category": "Roblox Guides",
+      "publisher": "Independent guide",
+      "url": "https://www.eleons.site/",
+      "links": [
+        {
+          "label": "Visit guide hub",
+          "url": "https://www.eleons.site/"
+        },
+        {
+          "label": "Code checks",
+          "url": "https://www.eleons.site/codes/"
+        },
+        {
+          "label": "Release information",
+          "url": "https://www.eleons.site/release/"
+        }
+      ]
+    },
+    {
+      "name": "Escape Academy",
+      "description": "Escape Academy walkthroughs, puzzle solutions, room codes, co-op help and DLC guides. Find the clues you need for your next escape.",
+      "updated": "2026-11-07",
+      "category": "PC / Indie Guides",
+      "publisher": "Independent guide",
+      "url": "https://www.escapeacademyguides.wiki/",
+      "links": [
+        {
+          "label": "Visit guide hub",
+          "url": "https://www.escapeacademyguides.wiki/"
+        },
+        {
+          "label": "Getting started",
+          "url": "https://www.escapeacademyguides.wiki/guide/"
+        }
+      ]
+    },
+    {
+      "name": "Evermore High",
+      "description": "Explore Evermore High on Roblox with guides to getting started, classes, outfits, customization, rewards, updates, and code redemption.",
+      "updated": "2026-10-31",
+      "category": "Roblox Guides",
+      "publisher": "Independent guide",
+      "url": "https://www.evermorehighguide.wiki/",
+      "links": [
+        {
+          "label": "Visit guide hub",
+          "url": "https://www.evermorehighguide.wiki/"
+        },
+        {
+          "label": "Getting started",
+          "url": "https://www.evermorehighguide.wiki/guide/"
+        },
+        {
+          "label": "Code checks",
+          "url": "https://www.evermorehighguide.wiki/codes/"
+        },
+        {
+          "label": "Updates",
+          "url": "https://www.evermorehighguide.wiki/updates/"
+        }
+      ]
+    },
+    {
+      "name": "Gilla VR",
+      "description": "Explore Gilla VR on Meta Quest. Learn arm-based movement, survive voice-sensitive monsters, try Be the Monster, and find community and pricing information.",
+      "updated": "2026-11-18",
+      "category": "PC / Indie Guides",
+      "publisher": "Independent guide",
+      "url": "https://www.gillavrguides.site/",
+      "links": [
+        {
+          "label": "Visit guide hub",
+          "url": "https://www.gillavrguides.site/"
+        },
+        {
+          "label": "Getting started",
+          "url": "https://www.gillavrguides.site/guide/"
+        }
+      ]
+    },
+    {
+      "name": "Guild Wars Afterlife",
+      "description": "Guild Wars Afterlife wiki with release date, skill drafting builds, Unformed dungeon guide, Xotecha story, preorder details, rewards and beginner tips.",
+      "updated": "2026-11-05",
+      "category": "PC / Indie Guides",
+      "publisher": "Independent guide",
+      "url": "https://www.guildwarsafterlifeguides.wiki/",
+      "links": [
+        {
+          "label": "Visit guide hub",
+          "url": "https://www.guildwarsafterlifeguides.wiki/"
+        },
+        {
+          "label": "Getting started",
+          "url": "https://www.guildwarsafterlifeguides.wiki/guide/"
+        },
+        {
+          "label": "Release information",
+          "url": "https://www.guildwarsafterlifeguides.wiki/release/"
+        }
+      ]
+    },
+    {
+      "name": "Gundam Assemble",
+      "description": "Explore Gundam Assemble miniatures, starter sets, tactics cards, battle rules, beginner guides and painting tips for tabletop play.",
+      "updated": "2026-11-03",
+      "category": "PC / Indie Guides",
+      "publisher": "Independent guide",
+      "url": "https://www.gundam-assembleguides.wiki/",
+      "links": [
+        {
+          "label": "Visit guide hub",
+          "url": "https://www.gundam-assembleguides.wiki/"
+        },
+        {
+          "label": "Getting started",
+          "url": "https://www.gundam-assembleguides.wiki/guide/"
+        },
+        {
+          "label": "Release information",
+          "url": "https://www.gundam-assembleguides.wiki/release/"
+        }
+      ]
+    },
+    {
+      "name": "Gundam Battle Operation 3",
+      "description": "Explore Gundam Battle Operation 3 mobile suits, SP skills, beginner guides, crossplay, release date, and network test updates for PS5 and Steam players.",
+      "updated": "2026-10-29",
+      "category": "PC / Indie Guides",
+      "publisher": "Independent guide",
+      "url": "https://www.gundambattleoperation3guides.wiki/",
+      "links": [
+        {
+          "label": "Visit guide hub",
+          "url": "https://www.gundambattleoperation3guides.wiki/"
+        },
+        {
+          "label": "Getting started",
+          "url": "https://www.gundambattleoperation3guides.wiki/guide/"
+        },
+        {
+          "label": "Release information",
+          "url": "https://www.gundambattleoperation3guides.wiki/release/"
+        }
+      ]
+    },
+    {
+      "name": "Guns of Eschaton",
+      "description": "Guns of Eschaton: explore combat, weapons, abilities, release information and the occult Western world through source-linked guides.",
+      "updated": "2026-12-08",
+      "category": "PC / Indie Guides",
+      "publisher": "Independent guide",
+      "url": "https://www.gunsofeschatonguides.wiki/",
+      "links": [
+        {
+          "label": "Visit guide hub",
+          "url": "https://www.gunsofeschatonguides.wiki/"
+        },
+        {
+          "label": "Getting started",
+          "url": "https://www.gunsofeschatonguides.wiki/guide/"
+        },
+        {
+          "label": "Platforms & access",
+          "url": "https://www.gunsofeschatonguides.wiki/platform/"
+        },
+        {
+          "label": "Release information",
+          "url": "https://www.gunsofeschatonguides.wiki/release/"
+        }
+      ]
+    },
+    {
+      "name": "Half Punch",
+      "description": "Ten practical Half Punch Roblox guides covering combat, training, servers, codes verification, and mobile or PC settings, plus a saved match-prep checklist.",
+      "updated": "2026-12-12",
+      "category": "Roblox Guides",
+      "publisher": "Independent guide",
+      "url": "https://www.halfpunchguides.wiki/",
+      "links": [
+        {
+          "label": "Visit guide hub",
+          "url": "https://www.halfpunchguides.wiki/"
+        },
+        {
+          "label": "Getting started",
+          "url": "https://www.halfpunchguides.wiki/guide/"
+        },
+        {
+          "label": "Platforms & access",
+          "url": "https://www.halfpunchguides.wiki/platform/"
+        }
+      ]
+    },
+    {
+      "name": "HARK THE GHOUL",
+      "description": "Explore HARK THE GHOUL with walkthroughs, weapon guides, boss strategies, character builds, hidden secrets, dungeon exploration tips, and demo guides.",
+      "updated": "2026-12-01",
+      "category": "PC / Indie Guides",
+      "publisher": "Independent guide",
+      "url": "https://www.harktheghoul.site/",
+      "links": [
+        {
+          "label": "Visit guide hub",
+          "url": "https://www.harktheghoul.site/"
+        },
+        {
+          "label": "Getting started",
+          "url": "https://www.harktheghoul.site/guide/"
+        },
+        {
+          "label": "Release information",
+          "url": "https://www.harktheghoul.site/release/"
+        }
+      ]
+    },
+    {
+      "name": "Hello Kitty Party Land",
+      "description": "Hello Kitty Party Land guides for Nintendo Switch and Switch 2: minigames, Sanrio characters, board games, stickers, avatar outfits and multiplayer tips.",
+      "updated": "2026-10-30",
+      "category": "PC / Indie Guides",
+      "publisher": "Independent guide",
+      "url": "https://www.hellokittypartylandguide.wiki/",
+      "links": [
+        {
+          "label": "Visit guide hub",
+          "url": "https://www.hellokittypartylandguide.wiki/"
+        },
+        {
+          "label": "Getting started",
+          "url": "https://www.hellokittypartylandguide.wiki/guide/"
+        },
+        {
+          "label": "Release information",
+          "url": "https://www.hellokittypartylandguide.wiki/release/"
+        }
+      ]
+    },
+    {
+      "name": "Hollywood Agent",
+      "description": "Plan your Hollywood Agent agency with eight in-depth guides, PC requirements, release checks and a free season checklist. Official facts and clear strategy advice.",
+      "updated": "2026-11-20",
+      "category": "PC / Indie Guides",
+      "publisher": "Independent guide",
+      "url": "https://www.hollywoodagentguides.wiki/",
+      "links": [
+        {
+          "label": "Visit guide hub",
+          "url": "https://www.hollywoodagentguides.wiki/"
+        },
+        {
+          "label": "Getting started",
+          "url": "https://www.hollywoodagentguides.wiki/guide/"
+        }
+      ]
+    },
+    {
+      "name": "Horses of Hoofprint Bay",
+      "description": "Horses of Hoofprint Bay guides for horse care, breeding, training and competitions in the hand-drawn PC stable-management simulation.",
+      "updated": "2026-11-05",
+      "category": "PC / Indie Guides",
+      "publisher": "Independent guide",
+      "url": "https://www.horsesofhoofprintbayguides.wiki/",
+      "links": [
+        {
+          "label": "Visit guide hub",
+          "url": "https://www.horsesofhoofprintbayguides.wiki/"
+        },
+        {
+          "label": "Getting started",
+          "url": "https://www.horsesofhoofprintbayguides.wiki/guide/"
+        },
+        {
+          "label": "Release information",
+          "url": "https://www.horsesofhoofprintbayguides.wiki/release/"
+        }
+      ]
+    },
+    {
+      "name": "Hull Rupture",
+      "description": "Hull Rupture guides for beginners, ship builds, resource management and tower defense. Plan your ship and prepare for alien assaults.",
+      "updated": "2026-11-04",
+      "category": "PC / Indie Guides",
+      "publisher": "Independent guide",
+      "url": "https://www.hullruptureguides.wiki/",
+      "links": [
+        {
+          "label": "Visit guide hub",
+          "url": "https://www.hullruptureguides.wiki/"
+        },
+        {
+          "label": "Getting started",
+          "url": "https://www.hullruptureguides.wiki/guide/"
+        },
+        {
+          "label": "Release information",
+          "url": "https://www.hullruptureguides.wiki/release/"
+        }
+      ]
+    },
+    {
+      "name": "I Am Cat Vacation",
+      "description": "I Am Cat Vacation guides for Quest, PS VR2 and Steam: setup, comfort, beach activities, current release and pricing checks, plus a saved VR checklist.",
+      "updated": "2026-12-10",
+      "category": "PC / Indie Guides",
+      "publisher": "Independent guide",
+      "url": "https://www.iamcatvacation.wiki/",
+      "links": [
+        {
+          "label": "Visit guide hub",
+          "url": "https://www.iamcatvacation.wiki/"
+        },
+        {
+          "label": "Getting started",
+          "url": "https://www.iamcatvacation.wiki/guide/"
+        },
+        {
+          "label": "Platforms & access",
+          "url": "https://www.iamcatvacation.wiki/platform/"
+        },
+        {
+          "label": "Release information",
+          "url": "https://www.iamcatvacation.wiki/release/"
+        }
+      ]
+    },
+    {
+      "name": "Injustice 3",
+      "description": "Explore Injustice 3 news, roster updates, release date details and reported leaks. Follow sourced reporting while official confirmation remains pending.",
+      "updated": "2026-12-10",
+      "category": "PC / Indie Guides",
+      "publisher": "Independent guide",
+      "url": "https://www.injustice3guides.wiki/",
+      "links": [
+        {
+          "label": "Visit guide hub",
+          "url": "https://www.injustice3guides.wiki/"
+        },
+        {
+          "label": "Release information",
+          "url": "https://www.injustice3guides.wiki/release/"
+        }
+      ]
+    },
+    {
+      "name": "Japanese Ramen Simulator",
+      "description": "Japanese Ramen Simulator guides for cooking, shop management, co-op, achievements and launch-day fixes, with sources and clear version notes.",
+      "updated": "2026-12-17",
+      "category": "PC / Indie Guides",
+      "publisher": "Independent guide",
+      "url": "https://japaneseramensimulatorwikis.wiki/",
+      "links": [
+        {
+          "label": "Visit guide hub",
+          "url": "https://japaneseramensimulatorwikis.wiki/"
+        },
+        {
+          "label": "Updates",
+          "url": "https://japaneseramensimulatorwikis.wiki/updates/"
+        }
+      ]
+    },
+    {
+      "name": "KeyCapy",
+      "description": "Discover KeyCapy, a cozy mechanical keyboard workshop game with capybara customers. Learn about the game and find its official Steam page.",
+      "updated": "2026-11-23",
+      "category": "PC / Indie Guides",
+      "publisher": "Independent guide",
+      "url": "https://www.keycapyguides.wiki/",
+      "links": [
+        {
+          "label": "Visit guide hub",
+          "url": "https://www.keycapyguides.wiki/"
+        }
+      ]
+    },
+    {
+      "name": "Maid Cafe Simulator",
+      "description": "An independent Steam guide to Maid Cafe Simulator: achievements, cafe progression, maids, DLC and verified launch troubleshooting.",
+      "updated": "2026-12-17",
+      "category": "PC / Indie Guides",
+      "publisher": "Independent guide",
+      "url": "https://maidcafesimulatorguide.wiki/",
+      "links": [
+        {
+          "label": "Visit guide hub",
+          "url": "https://maidcafesimulatorguide.wiki/"
+        }
+      ]
+    },
+    {
+      "name": "Moadra",
+      "description": "Explore Moadra guides with walkthroughs, boss strategies, map locations, ability upgrades, hidden secrets, and tips for surviving the alien world of Protea VI.",
+      "updated": "2026-10-25",
+      "category": "PC / Indie Guides",
+      "publisher": "Independent guide",
+      "url": "https://www.moadraguides.wiki/",
+      "links": [
+        {
+          "label": "Visit guide hub",
+          "url": "https://www.moadraguides.wiki/"
+        },
+        {
+          "label": "Getting started",
+          "url": "https://www.moadraguides.wiki/guide/"
+        },
+        {
+          "label": "Release information",
+          "url": "https://www.moadraguides.wiki/release/"
         }
       ]
     },
@@ -746,6 +1602,38 @@
       ]
     },
     {
+      "name": "Morioh High",
+      "description": "Learn Morioh High Stand awakening, PC controls and combat basics. Compare reported codes, troubleshoot problems, and save your beginner session checklist.",
+      "updated": "2026-12-17",
+      "category": "Roblox Guides",
+      "publisher": "Independent guide",
+      "url": "https://moriohhighguide.wiki/",
+      "links": [
+        {
+          "label": "Visit guide hub",
+          "url": "https://moriohhighguide.wiki/"
+        }
+      ]
+    },
+    {
+      "name": "Night Camp",
+      "description": "Start Night Camp with a beginner guide, then explore maps and events, compare classes and builds, plan a Fire Mage, and find official app links.",
+      "updated": "2026-11-22",
+      "category": "PC / Indie Guides",
+      "publisher": "Independent guide",
+      "url": "https://www.nightcampguides.wiki/",
+      "links": [
+        {
+          "label": "Visit guide hub",
+          "url": "https://www.nightcampguides.wiki/"
+        },
+        {
+          "label": "Getting started",
+          "url": "https://www.nightcampguides.wiki/guide/"
+        }
+      ]
+    },
+    {
       "name": "Ninja Civilization",
       "description": "In Ninja Civilization on Roblox, you can found a village or join one built by other players. Learn how resources, clans and elemental jutsu shape your first life.",
       "updated": "2026-12-14",
@@ -768,20 +1656,6 @@
       ]
     },
     {
-      "name": "PatchManual evergreen game guides",
-      "description": "Practical Roblox, Steam and indie game guides: redemption help, tier lists, progression routes and update explainers.",
-      "updated": "2026-12-11",
-      "category": "Roblox Guides",
-      "publisher": "Independent guide",
-      "url": "https://www.patchmanual.com/",
-      "links": [
-        {
-          "label": "Visit guide hub",
-          "url": "https://www.patchmanual.com/"
-        }
-      ]
-    },
-    {
       "name": "Patrol Sim",
       "description": "Plan your first Patrol Sim patrol with guides to calls, traffic stops, police vehicles and Cadet-to-Chief progression. Find the official Roblox experience.",
       "updated": "2026-12-19",
@@ -800,6 +1674,112 @@
         {
           "label": "Platforms & access",
           "url": "https://www.patrolsim.site/platform/"
+        }
+      ]
+    },
+    {
+      "name": "Pikmin 4",
+      "description": "Explore Pikmin 4 with an unofficial fan guide to walkthroughs, treasures, caves, Pikmin types, Oatchi upgrades and Dandori challenges on Nintendo Switch.",
+      "updated": "2026-11-03",
+      "category": "PC / Indie Guides",
+      "publisher": "Independent guide",
+      "url": "https://www.pikmin4.site/",
+      "links": [
+        {
+          "label": "Visit guide hub",
+          "url": "https://www.pikmin4.site/"
+        },
+        {
+          "label": "Getting started",
+          "url": "https://www.pikmin4.site/guide/"
+        },
+        {
+          "label": "Updates",
+          "url": "https://www.pikmin4.site/updates/"
+        }
+      ]
+    },
+    {
+      "name": "Playrooms",
+      "description": "Explore Playrooms walkthroughs, ball collection tips, upgrades, room guides, demo strategies, and survival advice for this eerie psychological horror game.",
+      "updated": "2026-11-03",
+      "category": "PC / Indie Guides",
+      "publisher": "Independent guide",
+      "url": "https://www.playroomsguides.wiki/",
+      "links": [
+        {
+          "label": "Visit guide hub",
+          "url": "https://www.playroomsguides.wiki/"
+        },
+        {
+          "label": "Getting started",
+          "url": "https://www.playroomsguides.wiki/guide/"
+        },
+        {
+          "label": "Updates",
+          "url": "https://www.playroomsguides.wiki/updates/"
+        }
+      ]
+    },
+    {
+      "name": "Project Rabbit",
+      "description": "Explore Project Rabbit guides covering release date, bosses, Soulslike combat, weapons, co-op gameplay, trailers, platforms, and PC system requirements.",
+      "updated": "2026-11-13",
+      "category": "PC / Indie Guides",
+      "publisher": "Independent guide",
+      "url": "https://www.projectrabbitguides.wiki/",
+      "links": [
+        {
+          "label": "Visit guide hub",
+          "url": "https://www.projectrabbitguides.wiki/"
+        },
+        {
+          "label": "Getting started",
+          "url": "https://www.projectrabbitguides.wiki/guide/"
+        },
+        {
+          "label": "Release information",
+          "url": "https://www.projectrabbitguides.wiki/release/"
+        }
+      ]
+    },
+    {
+      "name": "Quickdrive",
+      "description": "Quickdrive guides for Steam setup, traffic-racing tips, first-hour progression, multiplayer, leaderboards and PC settings. Save your session checklist.",
+      "updated": "2026-12-10",
+      "category": "PC / Indie Guides",
+      "publisher": "Independent guide",
+      "url": "https://www.quickdriveguides.wiki/",
+      "links": [
+        {
+          "label": "Visit guide hub",
+          "url": "https://www.quickdriveguides.wiki/"
+        },
+        {
+          "label": "Platforms & access",
+          "url": "https://www.quickdriveguides.wiki/platform/"
+        },
+        {
+          "label": "Release information",
+          "url": "https://www.quickdriveguides.wiki/release/"
+        }
+      ]
+    },
+    {
+      "name": "REALISTIC HOME DEFENSE",
+      "description": "Explore REALISTIC HOME DEFENSE guides for weapon mechanics, controls, aiming tips, tactical movement, equipment, game updates, and beginner strategies on Roblox.",
+      "updated": "2026-10-25",
+      "category": "Roblox Guides",
+      "publisher": "Independent guide",
+      "url": "https://www.realistichomedefenseguides.wiki/",
+      "links": [
+        {
+          "label": "Visit guide hub",
+          "url": "https://www.realistichomedefenseguides.wiki/"
+        },
+        {
+          "label": "Getting started",
+          "url": "https://www.realistichomedefenseguides.wiki/guide/"
         }
       ]
     },
@@ -848,6 +1828,60 @@
       ]
     },
     {
+      "name": "Roll for Cars",
+      "description": "Roll for Cars Roblox guides for beginners, luck, garage upgrades, collections, codes verification, controls and updates, with practical planning tools.",
+      "updated": "2026-12-13",
+      "category": "Roblox Guides",
+      "publisher": "Independent guide",
+      "url": "https://www.rollforcars.site/",
+      "links": [
+        {
+          "label": "Visit guide hub",
+          "url": "https://www.rollforcars.site/"
+        },
+        {
+          "label": "Platforms & access",
+          "url": "https://www.rollforcars.site/platform/"
+        }
+      ]
+    },
+    {
+      "name": "SCRAPSCRAP",
+      "description": "SCRAPSCRAP Wiki & Guide for Scrap Scrap: find the documented trinkets, check Last Trinket limits and follow the No Reboot route without changing your save plan.",
+      "updated": "2026-12-04",
+      "category": "PC / Indie Guides",
+      "publisher": "Independent guide",
+      "url": "https://www.scrapscrapguides.wiki/",
+      "links": [
+        {
+          "label": "Visit guide hub",
+          "url": "https://www.scrapscrapguides.wiki/"
+        },
+        {
+          "label": "Getting started",
+          "url": "https://www.scrapscrapguides.wiki/guide/"
+        }
+      ]
+    },
+    {
+      "name": "Sheru Bhai Life Simulator",
+      "description": "Explore Sheru Bhai Life Simulator with official download links, gameplay guides, luxury cars, controls, the royal mansion, update news and helpful tips.",
+      "updated": "2026-11-25",
+      "category": "PC / Indie Guides",
+      "publisher": "Independent guide",
+      "url": "https://www.sherubhailifesimulatorguides.wiki/",
+      "links": [
+        {
+          "label": "Visit guide hub",
+          "url": "https://www.sherubhailifesimulatorguides.wiki/"
+        },
+        {
+          "label": "Getting started",
+          "url": "https://www.sherubhailifesimulatorguides.wiki/guide/"
+        }
+      ]
+    },
+    {
       "name": "Shinobi Origins",
       "description": "Practical Shinobi Origins guides for progression, combat, abilities, co-op, codes and Roblox troubleshooting, with transparent sources.",
       "updated": "2026-12-15",
@@ -866,6 +1900,126 @@
         {
           "label": "Code checks",
           "url": "https://www.shinobioriginsguide.wiki/codes/"
+        }
+      ]
+    },
+    {
+      "name": "STAGE TOUR",
+      "description": "STAGE TOUR guides to songs, instruments, controller compatibility, multiplayer, platforms and release information.",
+      "updated": "2026-12-09",
+      "category": "PC / Indie Guides",
+      "publisher": "Independent guide",
+      "url": "https://www.stagetourguides.wiki/",
+      "links": [
+        {
+          "label": "Visit guide hub",
+          "url": "https://www.stagetourguides.wiki/"
+        },
+        {
+          "label": "Platforms & access",
+          "url": "https://www.stagetourguides.wiki/platform/"
+        },
+        {
+          "label": "Release information",
+          "url": "https://www.stagetourguides.wiki/release/"
+        }
+      ]
+    },
+    {
+      "name": "Steal Anime Egg",
+      "description": "Start Roblox Steal Anime Eggs with a verified beginner guide, current codes status, official links, and update checks for the correct game.",
+      "updated": "2026-12-17",
+      "category": "Roblox Guides",
+      "publisher": "Independent guide",
+      "url": "https://stealanimeegg.wiki/",
+      "links": [
+        {
+          "label": "Visit guide hub",
+          "url": "https://stealanimeegg.wiki/"
+        }
+      ]
+    },
+    {
+      "name": "Stygian Outer Gods",
+      "description": "Explore Stygian Outer Gods with walkthroughs, puzzle solutions, weapon guides, quests, endings and survival tips for the horrors of Kingsport.",
+      "updated": "2026-10-28",
+      "category": "PC / Indie Guides",
+      "publisher": "Independent guide",
+      "url": "https://www.stygianoutergodswiki.site/",
+      "links": [
+        {
+          "label": "Visit guide hub",
+          "url": "https://www.stygianoutergodswiki.site/"
+        },
+        {
+          "label": "Getting started",
+          "url": "https://www.stygianoutergodswiki.site/guide/"
+        },
+        {
+          "label": "Release information",
+          "url": "https://www.stygianoutergodswiki.site/release/"
+        }
+      ]
+    },
+    {
+      "name": "TankRat",
+      "description": "Explore 10 sourced TankRat guides: combat, salvage builds, PC and PS5 requirements, Steam demo, release date, and a saved launch checklist.",
+      "updated": "2026-12-11",
+      "category": "PC / Indie Guides",
+      "publisher": "Independent guide",
+      "url": "https://www.tankratguides.wiki/",
+      "links": [
+        {
+          "label": "Visit guide hub",
+          "url": "https://www.tankratguides.wiki/"
+        },
+        {
+          "label": "Platforms & access",
+          "url": "https://www.tankratguides.wiki/platform/"
+        },
+        {
+          "label": "Release information",
+          "url": "https://www.tankratguides.wiki/release/"
+        }
+      ]
+    },
+    {
+      "name": "The Legend of California",
+      "description": "Explore The Legend of California guides for survival, crafting, mining, ranch building, co-op, weapons, and playtest news in this open-world Western FPS.",
+      "updated": "2026-11-11",
+      "category": "PC / Indie Guides",
+      "publisher": "Independent guide",
+      "url": "https://www.thelegendofcaliforniaguides.wiki/",
+      "links": [
+        {
+          "label": "Visit guide hub",
+          "url": "https://www.thelegendofcaliforniaguides.wiki/"
+        },
+        {
+          "label": "Getting started",
+          "url": "https://www.thelegendofcaliforniaguides.wiki/guide/"
+        },
+        {
+          "label": "Platforms & access",
+          "url": "https://www.thelegendofcaliforniaguides.wiki/platform/"
+        },
+        {
+          "label": "Release information",
+          "url": "https://www.thelegendofcaliforniaguides.wiki/release/"
+        }
+      ]
+    },
+    {
+      "name": "Thief The Dark Project Remastered",
+      "description": "10 in-depth Thief guides: classic Gold, NewDark/TFix setup, stealth, campaigns, verified remaster platforms, safe buying and a saved checklist.",
+      "updated": "2026-12-07",
+      "category": "PC / Indie Guides",
+      "publisher": "Independent guide",
+      "url": "https://www.thiefthedarkprojectremasteredguides.wiki/",
+      "links": [
+        {
+          "label": "Visit guide hub",
+          "url": "https://www.thiefthedarkprojectremasteredguides.wiki/"
         }
       ]
     },
@@ -893,7 +2047,7 @@
     },
     {
       "name": "TROLLHEIM: GNOMES",
-      "description": "Explore TROLLHEIM: GNOMES guides for survival, crafting, treehouse building, mythical Vasen, co-op play, playtest access, release news, and beginner tips.",
+      "description": "Start Trollheim Gnomes with a practical first forest loop. Find survival, climbing, crafting, treehouse, Väsen and co-op guides plus a preparation checklist.",
       "updated": "2026-11-15",
       "category": "PC / Indie Guides",
       "publisher": "Independent guide",
@@ -911,7 +2065,7 @@
     },
     {
       "name": "Untangle The Internet",
-      "description": "Check the planned Steam release date and Windows system requirements for Untangle The Internet. Try the free demo solo or play online with up to five friends.",
+      "description": "Untangle The Internet guides: Steam demo, cable strategy, progression, controls, PC requirements and a source-checked release and pricing tracker.",
       "updated": "2026-12-13",
       "category": "PC / Indie Guides",
       "publisher": "Independent guide",
@@ -928,6 +2082,28 @@
         {
           "label": "Release information",
           "url": "https://www.untangletheinternetguides.wiki/release/"
+        }
+      ]
+    },
+    {
+      "name": "Wall World Strategy",
+      "description": "Eight detailed Wall World Strategy guides for colony planning, mining, resources, defense, expeditions and PC setup, plus a free interactive colony checklist.",
+      "updated": "2026-11-14",
+      "category": "PC / Indie Guides",
+      "publisher": "Independent guide",
+      "url": "https://www.wallworldstrategyguides.wiki/",
+      "links": [
+        {
+          "label": "Visit guide hub",
+          "url": "https://www.wallworldstrategyguides.wiki/"
+        },
+        {
+          "label": "Getting started",
+          "url": "https://www.wallworldstrategyguides.wiki/guide/"
+        },
+        {
+          "label": "Release information",
+          "url": "https://www.wallworldstrategyguides.wiki/release/"
         }
       ]
     },
@@ -950,6 +2126,72 @@
         {
           "label": "Updates",
           "url": "https://www.warframetauguides.wiki/updates/"
+        }
+      ]
+    },
+    {
+      "name": "We Were Here Tomorrow",
+      "description": "Explore We Were Here Tomorrow walkthroughs, puzzle solutions, co-op tips, crossplay help, and chapter guides to solve every mystery with your partner.",
+      "updated": "2026-10-22",
+      "category": "PC / Indie Guides",
+      "publisher": "Independent guide",
+      "url": "https://www.wewereheretomorrowguides.wiki/",
+      "links": [
+        {
+          "label": "Visit guide hub",
+          "url": "https://www.wewereheretomorrowguides.wiki/"
+        },
+        {
+          "label": "Getting started",
+          "url": "https://www.wewereheretomorrowguides.wiki/guide/"
+        },
+        {
+          "label": "Release information",
+          "url": "https://www.wewereheretomorrowguides.wiki/release/"
+        }
+      ]
+    },
+    {
+      "name": "Winds of Viridia",
+      "description": "Explore Winds of Viridia with demo guides, combat tips, platform details, and release updates for PC and Nintendo Switch 2.",
+      "updated": "2026-10-29",
+      "category": "PC / Indie Guides",
+      "publisher": "Independent guide",
+      "url": "https://www.windsofviridiaguide.wiki/",
+      "links": [
+        {
+          "label": "Visit guide hub",
+          "url": "https://www.windsofviridiaguide.wiki/"
+        },
+        {
+          "label": "Getting started",
+          "url": "https://www.windsofviridiaguide.wiki/guide/"
+        },
+        {
+          "label": "Release information",
+          "url": "https://www.windsofviridiaguide.wiki/release/"
+        }
+      ]
+    },
+    {
+      "name": "World of Anterra",
+      "description": "World of Anterra guides to exploration, combat, platforms and release updates, with confirmed details and clear limits on what is known.",
+      "updated": "2026-10-27",
+      "category": "PC / Indie Guides",
+      "publisher": "Independent guide",
+      "url": "https://www.worldofanterraguides.wiki/",
+      "links": [
+        {
+          "label": "Visit guide hub",
+          "url": "https://www.worldofanterraguides.wiki/"
+        },
+        {
+          "label": "Getting started",
+          "url": "https://www.worldofanterraguides.wiki/guide/"
+        },
+        {
+          "label": "Release information",
+          "url": "https://www.worldofanterraguides.wiki/release/"
         }
       ]
     }
