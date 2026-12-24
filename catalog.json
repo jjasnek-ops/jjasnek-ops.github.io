@@ -2,7 +2,7 @@
   "schema_version": 1,
   "title": "Open Game Guides & Patch Directory",
   "url": "https://jjasnek-ops.github.io/",
-  "updated": "2026-12-21",
+  "updated": "2026-12-23",
   "featured_hub": {
     "name": "PatchManual",
     "url": "https://www.patchmanual.com/",
@@ -70,7 +70,7 @@
     {
       "name": "Blox Fruits",
       "description": "Practical Blox Fruits guides for choosing a grinding fruit, planning quests, and checking official code channels.",
-      "updated": "2026-12-11",
+      "updated": "2026-12-22",
       "category": "Roblox Guides",
       "publisher": "PatchManual",
       "url": "https://www.patchmanual.com/games/blox-fruits/",
@@ -276,6 +276,20 @@
       ]
     },
     {
+      "name": "No Man's Sky",
+      "description": "Start No Man’s Sky with a clear route through first-planet survival, starship repairs, construction research and a powered base teleporter.",
+      "updated": "2026-12-23",
+      "category": "PC / Indie Guides",
+      "publisher": "PatchManual",
+      "url": "https://www.patchmanual.com/games/no-mans-sky/",
+      "links": [
+        {
+          "label": "Game guides",
+          "url": "https://www.patchmanual.com/games/no-mans-sky/"
+        }
+      ]
+    },
+    {
       "name": "Palworld",
       "description": "Automate berries, breed Anubis, divide work between Pals and prepare a Ground team for Zoe and Grizzbolt.",
       "updated": "2026-12-17",
@@ -292,7 +306,7 @@
     {
       "name": "PatchManual Interactive Game Tools",
       "description": "Plan Blox Fruits mastery, compare Fisch catch profits and estimate Grow a Garden crop values with interactive calculators and editable assumptions.",
-      "updated": "2026-12-20",
+      "updated": "2026-12-23",
       "category": "Interactive Tools",
       "publisher": "PatchManual",
       "url": "https://www.patchmanual.com/tools/",
@@ -431,7 +445,7 @@
     },
     {
       "name": "10 Million Pixels",
-      "description": "Plan your Golden Pixel hunt in 10 Million Pixels: understand ball upgrades, explore the pixel map, and check Steam details and demo impressions.",
+      "description": "Find 10 Million Pixels beginner guides, ball upgrades, a procedural map guide and a mining checklist to plan your Golden Pixel hunt.",
       "updated": "2026-12-18",
       "category": "PC / Indie Guides",
       "publisher": "Independent guide",
@@ -448,6 +462,24 @@
         {
           "label": "Platforms & access",
           "url": "https://www.10millionpixels.site/platform/"
+        }
+      ]
+    },
+    {
+      "name": "13 Days to Escape",
+      "description": "13 Days to Escape Wiki for Roblox: prison maps, daily routines, tools and escape guides for planning your breakout.",
+      "updated": "2026-12-23",
+      "category": "Roblox Guides",
+      "publisher": "Independent guide",
+      "url": "https://www.13daystoescapeguides.wiki/",
+      "links": [
+        {
+          "label": "Visit guide hub",
+          "url": "https://www.13daystoescapeguides.wiki/"
+        },
+        {
+          "label": "Getting started",
+          "url": "https://www.13daystoescapeguides.wiki/guide/"
         }
       ]
     },
@@ -1744,6 +1776,32 @@
       ]
     },
     {
+      "name": "Put Out The Sun",
+      "description": "Choose weapons, keep ice flowing and plan water-drone automation in Put Out The Sun. Steam PC guides for solo runs and one-to-six-player co-op.",
+      "updated": "2026-12-23",
+      "category": "Roblox Guides",
+      "publisher": "Independent guide",
+      "url": "https://www.putoutthesunguide.wiki/",
+      "links": [
+        {
+          "label": "Visit guide hub",
+          "url": "https://www.putoutthesunguide.wiki/"
+        },
+        {
+          "label": "Getting started",
+          "url": "https://www.putoutthesunguide.wiki/guide/"
+        },
+        {
+          "label": "Platforms & access",
+          "url": "https://www.putoutthesunguide.wiki/platform/"
+        },
+        {
+          "label": "Release information",
+          "url": "https://www.putoutthesunguide.wiki/release/"
+        }
+      ]
+    },
+    {
       "name": "Quickdrive",
       "description": "Quickdrive guides for Steam setup, traffic-racing tips, first-hour progression, multiplayer, leaderboards and PC settings. Save your session checklist.",
       "updated": "2026-12-10",
@@ -1785,7 +1843,7 @@
     },
     {
       "name": "Road to Area 51",
-      "description": "Find Road to Area 51 codes, redeem them in the Roblox shop and plan your first 51-mile trip with up to four players per truck. Learn where to loot and refuel.",
+      "description": "Plan your Road to Area 51 run with route guides, all endings compared, the secret Rocket/Moon walkthrough and an interactive route checklist.",
       "updated": "2026-12-08",
       "category": "Roblox Guides",
       "publisher": "Independent guide",
@@ -1807,7 +1865,7 @@
     },
     {
       "name": "Roburbia",
-      "description": "Explore Roburbia on Roblox with guides to baby milestones, toddler care, home building, jobs, gardening, cooking, fishing, and the latest updates.",
+      "description": "Plan your next Roburbia Roblox session: compare houses, learn building basics, try room layouts and track home setup with a free local checklist.",
       "updated": "2026-12-20",
       "category": "Roblox Guides",
       "publisher": "Independent guide",
@@ -2025,7 +2083,7 @@
     },
     {
       "name": "Towers of Babble",
-      "description": "Choose words for defense, resources and healing in Towers of Babble. Read word examples, harvest and aura guides, and tower strategy before your next run.",
+      "description": "Find Towers of Babble best words by role, learn practical word-building tips, and plan defense, harvesting and healing with guides and an interactive checklist.",
       "updated": "2026-12-18",
       "category": "PC / Indie Guides",
       "publisher": "Independent guide",
