@@ -2,7 +2,7 @@
   "schema_version": 1,
   "title": "Open Game Guides & Patch Directory",
   "url": "https://jjasnek-ops.github.io/",
-  "updated": "2026-12-23",
+  "updated": "2026-12-30",
   "featured_hub": {
     "name": "PatchManual",
     "url": "https://www.patchmanual.com/",
@@ -56,7 +56,7 @@
     {
       "name": "Baldur's Gate 3",
       "description": "Practical Baldur's Gate 3 guides for the Arcane Tower elevator, inventory and camp storage, long rests and the Risen Road Toll House cellar.",
-      "updated": "2026-12-15",
+      "updated": "2026-12-29",
       "category": "PC / Indie Guides",
       "publisher": "PatchManual",
       "url": "https://www.patchmanual.com/games/baldurs-gate-3/",
@@ -92,7 +92,7 @@
     {
       "name": "Blue Lock Rivals",
       "description": "Learn practical 5v5 football, choose a Style and Flow for your role, and verify controls, spins and code eligibility.",
-      "updated": "2026-12-11",
+      "updated": "2026-12-25",
       "category": "Roblox Guides",
       "publisher": "PatchManual",
       "url": "https://www.patchmanual.com/games/blue-lock-rivals/",
@@ -126,6 +126,76 @@
       ]
     },
     {
+      "name": "Cyberpunk 2077",
+      "description": "Plan a first Cyberpunk 2077 build with attribute and perk budgets, cyberware capacity checks and practical upgrade decisions.",
+      "updated": "2026-12-26",
+      "category": "PC / Indie Guides",
+      "publisher": "PatchManual",
+      "url": "https://www.patchmanual.com/games/cyberpunk-2077/",
+      "links": [
+        {
+          "label": "Game guides",
+          "url": "https://www.patchmanual.com/games/cyberpunk-2077/"
+        }
+      ]
+    },
+    {
+      "name": "Dave the Diver",
+      "description": "Choose an upgrade from the limit ending your dives, control cargo weight and leave enough oxygen for a known exit. Plan a small sushi menu, reserve ingredients before enhancing and use Auto Supply with attention to batch size and leftovers.",
+      "updated": "2026-12-25",
+      "category": "PC / Indie Guides",
+      "publisher": "PatchManual",
+      "url": "https://www.patchmanual.com/games/dave-the-diver/",
+      "links": [
+        {
+          "label": "Game guides",
+          "url": "https://www.patchmanual.com/games/dave-the-diver/"
+        }
+      ]
+    },
+    {
+      "name": "Dead Cells",
+      "description": "Read gear colours before choosing scrolls, concentrate useful damage scaling and handle off-colour choices deliberately. Find the first permanent traversal runes and distinguish a new route unlock from the temporary equipment in your current run.",
+      "updated": "2026-12-29",
+      "category": "PC / Indie Guides",
+      "publisher": "PatchManual",
+      "url": "https://www.patchmanual.com/games/dead-cells/",
+      "links": [
+        {
+          "label": "Game guides",
+          "url": "https://www.patchmanual.com/games/dead-cells/"
+        }
+      ]
+    },
+    {
+      "name": "Deep Rock Galactic",
+      "description": "Prepare promotions, crafting mineral budgets, Nitra reserves and shared resupply in Deep Rock Galactic.",
+      "updated": "2026-12-29",
+      "category": "PC / Indie Guides",
+      "publisher": "PatchManual",
+      "url": "https://www.patchmanual.com/games/deep-rock-galactic/",
+      "links": [
+        {
+          "label": "Game guides",
+          "url": "https://www.patchmanual.com/games/deep-rock-galactic/"
+        }
+      ]
+    },
+    {
+      "name": "Don't Starve Together",
+      "description": "Prepare renewable light and food, check character needs and prototype useful equipment before committing to a large camp. Prepare warming stops, check a Thermal Stone and preserve usable food before winter trips become longer and riskier.",
+      "updated": "2026-12-25",
+      "category": "PC / Indie Guides",
+      "publisher": "PatchManual",
+      "url": "https://www.patchmanual.com/games/dont-starve-together/",
+      "links": [
+        {
+          "label": "Game guides",
+          "url": "https://www.patchmanual.com/games/dont-starve-together/"
+        }
+      ]
+    },
+    {
       "name": "Dress To Impress",
       "description": "Build readable runway outfits with layering advice, code verification, and a careful guide to updates and quests.",
       "updated": "2026-12-15",
@@ -150,7 +220,7 @@
     {
       "name": "Elden Ring",
       "description": "Explore Limgrave in the original Elden Ring, unlock leveling and Torrent, and prepare a weapon and stamina routine before tougher fights.",
-      "updated": "2026-12-17",
+      "updated": "2026-12-29",
       "category": "PC / Indie Guides",
       "publisher": "PatchManual",
       "url": "https://www.patchmanual.com/games/elden-ring/",
@@ -164,7 +234,7 @@
     {
       "name": "Factorio",
       "description": "Build a working steam power block and follow iron and copper through a small automation science line in unmodded Factorio.",
-      "updated": "2026-12-17",
+      "updated": "2026-12-29",
       "category": "PC / Indie Guides",
       "publisher": "PatchManual",
       "url": "https://www.patchmanual.com/games/factorio/",
@@ -198,9 +268,23 @@
       ]
     },
     {
+      "name": "Genshin Impact",
+      "description": "Calculate Original Resin recovery, read reward costs and choose upgrade materials before spending your next farming session. Keep Acquaint and Intertwined Fates separate, convert Primogems into a pull budget and check banner details before wishing.",
+      "updated": "2026-12-26",
+      "category": "PC / Indie Guides",
+      "publisher": "PatchManual",
+      "url": "https://www.patchmanual.com/games/genshin-impact/",
+      "links": [
+        {
+          "label": "Game guides",
+          "url": "https://www.patchmanual.com/games/genshin-impact/"
+        }
+      ]
+    },
+    {
       "name": "Grow a Garden",
       "description": "Build a dependable Roblox garden with beginner guidance, honest code checks, crop and mutation advice, and repeatable Sheckle routines.",
-      "updated": "2026-12-11",
+      "updated": "2026-12-29",
       "category": "Roblox Guides",
       "publisher": "PatchManual",
       "url": "https://www.patchmanual.com/games/grow-a-garden/",
@@ -236,7 +320,7 @@
     {
       "name": "Helldivers 2",
       "description": "Prepare a first Helldivers 2 mission, call stratagems safely and plan spending across samples, Medals, Requisitions and Warbonds.",
-      "updated": "2026-12-20",
+      "updated": "2026-12-26",
       "category": "PC / Indie Guides",
       "publisher": "PatchManual",
       "url": "https://www.patchmanual.com/games/helldivers-2/",
@@ -262,9 +346,37 @@
       ]
     },
     {
+      "name": "Honkai: Star Rail",
+      "description": "Use the 300-point normal Power cap, six-minute recovery and actual upgrade requirements to plan your next material claims. Count event-compatible passes, convert Stellar Jade at 160 per ticket and compare a conservative Warp goal without predicting outcomes.",
+      "updated": "2026-12-26",
+      "category": "PC / Indie Guides",
+      "publisher": "PatchManual",
+      "url": "https://www.patchmanual.com/games/honkai-star-rail/",
+      "links": [
+        {
+          "label": "Game guides",
+          "url": "https://www.patchmanual.com/games/honkai-star-rail/"
+        }
+      ]
+    },
+    {
+      "name": "Minecraft",
+      "description": "Convert Overworld and Nether coordinates, record a return route and test portal links before moving valuable equipment. Set up a level-30 enchanting table, distinguish the level requirement from spending and check an offer before using lapis.",
+      "updated": "2026-12-29",
+      "category": "PC / Indie Guides",
+      "publisher": "PatchManual",
+      "url": "https://www.patchmanual.com/games/minecraft/",
+      "links": [
+        {
+          "label": "Game guides",
+          "url": "https://www.patchmanual.com/games/minecraft/"
+        }
+      ]
+    },
+    {
       "name": "Monster Hunter Wilds",
       "description": "Compare three starter weapons, break wounds with Focus Strikes, fit decorations and choose weak points for harder hunts.",
-      "updated": "2026-12-17",
+      "updated": "2026-12-29",
       "category": "PC / Indie Guides",
       "publisher": "PatchManual",
       "url": "https://www.patchmanual.com/games/monster-hunter-wilds/",
@@ -278,7 +390,7 @@
     {
       "name": "No Man's Sky",
       "description": "Start No Man’s Sky with a clear route through first-planet survival, starship repairs, construction research and a powered base teleporter.",
-      "updated": "2026-12-23",
+      "updated": "2026-12-26",
       "category": "PC / Indie Guides",
       "publisher": "PatchManual",
       "url": "https://www.patchmanual.com/games/no-mans-sky/",
@@ -290,9 +402,23 @@
       ]
     },
     {
+      "name": "Oxygen Not Included",
+      "description": "Plan breathing demand, diffuser capacity, food reserves and early-colony electricity in Oxygen Not Included.",
+      "updated": "2026-12-29",
+      "category": "PC / Indie Guides",
+      "publisher": "PatchManual",
+      "url": "https://www.patchmanual.com/games/oxygen-not-included/",
+      "links": [
+        {
+          "label": "Game guides",
+          "url": "https://www.patchmanual.com/games/oxygen-not-included/"
+        }
+      ]
+    },
+    {
       "name": "Palworld",
       "description": "Automate berries, breed Anubis, divide work between Pals and prepare a Ground team for Zoe and Grizzbolt.",
-      "updated": "2026-12-17",
+      "updated": "2026-12-26",
       "category": "PC / Indie Guides",
       "publisher": "PatchManual",
       "url": "https://www.patchmanual.com/games/palworld/",
@@ -306,7 +432,7 @@
     {
       "name": "PatchManual Interactive Game Tools",
       "description": "Plan Blox Fruits mastery, compare Fisch catch profits and estimate Grow a Garden crop values with interactive calculators and editable assumptions.",
-      "updated": "2026-12-23",
+      "updated": "2026-12-30",
       "category": "Interactive Tools",
       "publisher": "PatchManual",
       "url": "https://www.patchmanual.com/tools/",
@@ -330,6 +456,34 @@
       ]
     },
     {
+      "name": "Path of Exile 2",
+      "description": "Inspect a skill, its support compatibility and resource costs before spending an uncut gem or replacing working equipment. Separate life, resistances and other defenses, preserve equipment requirements and change one cause of a failed boss attempt at a time.",
+      "updated": "2026-12-29",
+      "category": "PC / Indie Guides",
+      "publisher": "PatchManual",
+      "url": "https://www.patchmanual.com/games/path-of-exile-2/",
+      "links": [
+        {
+          "label": "Game guides",
+          "url": "https://www.patchmanual.com/games/path-of-exile-2/"
+        }
+      ]
+    },
+    {
+      "name": "Project Zomboid",
+      "description": "Choose a manageable first shelter, separate hunger relief from calories and count usable food before extending a loot route. Check generator knowledge, placement and condition, then plan fuel using measured in-game consumption instead of a universal rate.",
+      "updated": "2026-12-29",
+      "category": "PC / Indie Guides",
+      "publisher": "PatchManual",
+      "url": "https://www.patchmanual.com/games/project-zomboid/",
+      "links": [
+        {
+          "label": "Game guides",
+          "url": "https://www.patchmanual.com/games/project-zomboid/"
+        }
+      ]
+    },
+    {
       "name": "R.E.P.O.",
       "description": "Protect valuables, respond to monsters, choose useful upgrades and coordinate co-op extractions in semiwork’s physics horror game.",
       "updated": "2026-12-11",
@@ -344,6 +498,48 @@
         {
           "label": "Start here",
           "url": "https://www.patchmanual.com/games/repo-game/overview/"
+        }
+      ]
+    },
+    {
+      "name": "Red Dead Redemption 2",
+      "description": "Prepare Story Mode horse care, bonding and ordinary perfect-pelt hunts in Red Dead Redemption 2.",
+      "updated": "2026-12-29",
+      "category": "PC / Indie Guides",
+      "publisher": "PatchManual",
+      "url": "https://www.patchmanual.com/games/red-dead-redemption-2/",
+      "links": [
+        {
+          "label": "Game guides",
+          "url": "https://www.patchmanual.com/games/red-dead-redemption-2/"
+        }
+      ]
+    },
+    {
+      "name": "RimWorld",
+      "description": "Organize a first RimWorld colony with rice, meal reserves, a working freezer and cooking bills that connect ingredients to meals.",
+      "updated": "2026-12-29",
+      "category": "PC / Indie Guides",
+      "publisher": "PatchManual",
+      "url": "https://www.patchmanual.com/games/rimworld/",
+      "links": [
+        {
+          "label": "Game guides",
+          "url": "https://www.patchmanual.com/games/rimworld/"
+        }
+      ]
+    },
+    {
+      "name": "Satisfactory",
+      "description": "Build a first iron production line and balance coal generators, water supply and usable factory power in Satisfactory.",
+      "updated": "2026-12-29",
+      "category": "PC / Indie Guides",
+      "publisher": "PatchManual",
+      "url": "https://www.patchmanual.com/games/satisfactory/",
+      "links": [
+        {
+          "label": "Game guides",
+          "url": "https://www.patchmanual.com/games/satisfactory/"
         }
       ]
     },
@@ -366,9 +562,23 @@
       ]
     },
     {
+      "name": "Slay the Spire",
+      "description": "Compare target-card draw odds without chasing a universal deck size and distinguish seeing a card from being able to play it. Read an Act 1 route with fallback options and choose rewards around your next fight rather than a predetermined deck archetype.",
+      "updated": "2026-12-29",
+      "category": "PC / Indie Guides",
+      "publisher": "PatchManual",
+      "url": "https://www.patchmanual.com/games/slay-the-spire/",
+      "links": [
+        {
+          "label": "Game guides",
+          "url": "https://www.patchmanual.com/games/slay-the-spire/"
+        }
+      ]
+    },
+    {
       "name": "Stardew Valley",
       "description": "Practical Stardew Valley guides for spring crops, Community Center bundles, greenhouse setup and a first fishing trip.",
-      "updated": "2026-12-15",
+      "updated": "2026-12-29",
       "category": "PC / Indie Guides",
       "publisher": "PatchManual",
       "url": "https://www.patchmanual.com/games/stardew-valley/",
@@ -404,7 +614,7 @@
     {
       "name": "Subnautica",
       "description": "Plan your first dives in the original Subnautica, fill an oxygen tank and build the tools needed to repair Lifepod 5.",
-      "updated": "2026-12-17",
+      "updated": "2026-12-26",
       "category": "PC / Indie Guides",
       "publisher": "PatchManual",
       "url": "https://www.patchmanual.com/games/subnautica/",
@@ -418,7 +628,7 @@
     {
       "name": "Terraria",
       "description": "Practical Terraria guides for valid NPC housing, pylon networks, fishing ponds and herb farms, with clear setup and troubleshooting steps.",
-      "updated": "2026-12-12",
+      "updated": "2026-12-29",
       "category": "PC / Indie Guides",
       "publisher": "PatchManual",
       "url": "https://www.patchmanual.com/games/terraria/",
@@ -430,9 +640,23 @@
       ]
     },
     {
+      "name": "The Witcher 3: Wild Hunt",
+      "description": "Check crafting diagrams, upgrade components, alchemy recipes and potion replenishment in The Witcher 3.",
+      "updated": "2026-12-29",
+      "category": "PC / Indie Guides",
+      "publisher": "PatchManual",
+      "url": "https://www.patchmanual.com/games/the-witcher-3/",
+      "links": [
+        {
+          "label": "Game guides",
+          "url": "https://www.patchmanual.com/games/the-witcher-3/"
+        }
+      ]
+    },
+    {
       "name": "Valheim",
       "description": "Plan your first trips through the Meadows with three foods and a longer Rested bonus at camp.",
-      "updated": "2026-12-17",
+      "updated": "2026-12-29",
       "category": "PC / Indie Guides",
       "publisher": "PatchManual",
       "url": "https://www.patchmanual.com/games/valheim/",
@@ -440,6 +664,20 @@
         {
           "label": "Game guides",
           "url": "https://www.patchmanual.com/games/valheim/"
+        }
+      ]
+    },
+    {
+      "name": "Vampire Survivors",
+      "description": "Check classic weapon-passive pairs, distinguish recipe readiness from chest eligibility and diagnose a stalled evolution. Use a normal six-passive budget, reserve recipe partners and distinguish level-up choices from stage pickups beyond the cap.",
+      "updated": "2026-12-25",
+      "category": "PC / Indie Guides",
+      "publisher": "PatchManual",
+      "url": "https://www.patchmanual.com/games/vampire-survivors/",
+      "links": [
+        {
+          "label": "Game guides",
+          "url": "https://www.patchmanual.com/games/vampire-survivors/"
         }
       ]
     },
@@ -462,24 +700,6 @@
         {
           "label": "Platforms & access",
           "url": "https://www.10millionpixels.site/platform/"
-        }
-      ]
-    },
-    {
-      "name": "13 Days to Escape",
-      "description": "13 Days to Escape Wiki for Roblox: prison maps, daily routines, tools and escape guides for planning your breakout.",
-      "updated": "2026-12-23",
-      "category": "Roblox Guides",
-      "publisher": "Independent guide",
-      "url": "https://www.13daystoescapeguides.wiki/",
-      "links": [
-        {
-          "label": "Visit guide hub",
-          "url": "https://www.13daystoescapeguides.wiki/"
-        },
-        {
-          "label": "Getting started",
-          "url": "https://www.13daystoescapeguides.wiki/guide/"
         }
       ]
     },
@@ -634,10 +854,6 @@
         {
           "label": "Getting started",
           "url": "https://www.animemonguides.wiki/guide/"
-        },
-        {
-          "label": "Code checks",
-          "url": "https://www.animemonguides.wiki/codes/"
         }
       ]
     },
@@ -656,10 +872,6 @@
         {
           "label": "Getting started",
           "url": "https://www.arcane101guides.wiki/guide/"
-        },
-        {
-          "label": "Code checks",
-          "url": "https://www.arcane101guides.wiki/codes/"
         }
       ]
     },
@@ -874,28 +1086,6 @@
       ]
     },
     {
-      "name": "Chop a Tree and Grow an Egg",
-      "description": "Find active codes, compare fruit mutations before feeding eggs, and plan chocolate farming and Christmas Shop purchases with focused guides.",
-      "updated": "2026-12-20",
-      "category": "Roblox Guides",
-      "publisher": "Independent guide",
-      "url": "https://www.chop-a-tree-and-grow-an-egg.site/",
-      "links": [
-        {
-          "label": "Visit guide hub",
-          "url": "https://www.chop-a-tree-and-grow-an-egg.site/"
-        },
-        {
-          "label": "Code checks",
-          "url": "https://www.chop-a-tree-and-grow-an-egg.site/codes/"
-        },
-        {
-          "label": "Game mechanics",
-          "url": "https://www.chop-a-tree-and-grow-an-egg.site/mechanics/"
-        }
-      ]
-    },
-    {
       "name": "Closing Shift",
       "description": "Closing Shift Roblox codes and wiki: escape objectives, four keys, elevator codes, animatronics, and voice chat in DoggyTroug’s horror game.",
       "updated": "2026-11-08",
@@ -1034,10 +1224,6 @@
         {
           "label": "Getting started",
           "url": "https://www.digthedesertguides.wiki/guide/"
-        },
-        {
-          "label": "Code checks",
-          "url": "https://www.digthedesertguides.wiki/codes/"
         }
       ]
     },
@@ -1666,50 +1852,6 @@
       ]
     },
     {
-      "name": "Ninja Civilization",
-      "description": "In Ninja Civilization on Roblox, you can found a village or join one built by other players. Learn how resources, clans and elemental jutsu shape your first life.",
-      "updated": "2026-12-14",
-      "category": "Roblox Guides",
-      "publisher": "Independent guide",
-      "url": "https://www.ninjacivilizationguides.wiki/",
-      "links": [
-        {
-          "label": "Visit guide hub",
-          "url": "https://www.ninjacivilizationguides.wiki/"
-        },
-        {
-          "label": "Code checks",
-          "url": "https://www.ninjacivilizationguides.wiki/codes/"
-        },
-        {
-          "label": "Platforms & access",
-          "url": "https://www.ninjacivilizationguides.wiki/platform/"
-        }
-      ]
-    },
-    {
-      "name": "Patrol Sim",
-      "description": "Plan your first Patrol Sim patrol with guides to calls, traffic stops, police vehicles and Cadet-to-Chief progression. Find the official Roblox experience.",
-      "updated": "2026-12-19",
-      "category": "Roblox Guides",
-      "publisher": "Independent guide",
-      "url": "https://www.patrolsim.site/",
-      "links": [
-        {
-          "label": "Visit guide hub",
-          "url": "https://www.patrolsim.site/"
-        },
-        {
-          "label": "Code checks",
-          "url": "https://www.patrolsim.site/codes/"
-        },
-        {
-          "label": "Platforms & access",
-          "url": "https://www.patrolsim.site/platform/"
-        }
-      ]
-    },
-    {
       "name": "Pikmin 4",
       "description": "Explore Pikmin 4 with an unofficial fan guide to walkthroughs, treasures, caves, Pikmin types, Oatchi upgrades and Dandori challenges on Nintendo Switch.",
       "updated": "2026-11-03",
@@ -1728,6 +1870,28 @@
         {
           "label": "Updates",
           "url": "https://www.pikmin4.site/updates/"
+        }
+      ]
+    },
+    {
+      "name": "Pixel Smash",
+      "description": "Pixel Smash codes, updates, controls, fighter packs, game modes and free reward guides for the Roblox platform fighter. Independent player wiki.",
+      "updated": "2026-12-25",
+      "category": "Roblox Guides",
+      "publisher": "Independent guide",
+      "url": "https://www.pixelsmashguide.wiki/",
+      "links": [
+        {
+          "label": "Visit guide hub",
+          "url": "https://www.pixelsmashguide.wiki/"
+        },
+        {
+          "label": "Code checks",
+          "url": "https://www.pixelsmashguide.wiki/codes/"
+        },
+        {
+          "label": "Updates",
+          "url": "https://www.pixelsmashguide.wiki/updates/"
         }
       ]
     },
@@ -1772,32 +1936,6 @@
         {
           "label": "Release information",
           "url": "https://www.projectrabbitguides.wiki/release/"
-        }
-      ]
-    },
-    {
-      "name": "Put Out The Sun",
-      "description": "Choose weapons, keep ice flowing and plan water-drone automation in Put Out The Sun. Steam PC guides for solo runs and one-to-six-player co-op.",
-      "updated": "2026-12-23",
-      "category": "Roblox Guides",
-      "publisher": "Independent guide",
-      "url": "https://www.putoutthesunguide.wiki/",
-      "links": [
-        {
-          "label": "Visit guide hub",
-          "url": "https://www.putoutthesunguide.wiki/"
-        },
-        {
-          "label": "Getting started",
-          "url": "https://www.putoutthesunguide.wiki/guide/"
-        },
-        {
-          "label": "Platforms & access",
-          "url": "https://www.putoutthesunguide.wiki/platform/"
-        },
-        {
-          "label": "Release information",
-          "url": "https://www.putoutthesunguide.wiki/release/"
         }
       ]
     },
@@ -1936,28 +2074,6 @@
         {
           "label": "Getting started",
           "url": "https://www.sherubhailifesimulatorguides.wiki/guide/"
-        }
-      ]
-    },
-    {
-      "name": "Shinobi Origins",
-      "description": "Practical Shinobi Origins guides for progression, combat, abilities, co-op, codes and Roblox troubleshooting, with transparent sources.",
-      "updated": "2026-12-15",
-      "category": "Roblox Guides",
-      "publisher": "Independent guide",
-      "url": "https://www.shinobioriginsguide.wiki/",
-      "links": [
-        {
-          "label": "Visit guide hub",
-          "url": "https://www.shinobioriginsguide.wiki/"
-        },
-        {
-          "label": "Getting started",
-          "url": "https://www.shinobioriginsguide.wiki/guide/"
-        },
-        {
-          "label": "Code checks",
-          "url": "https://www.shinobioriginsguide.wiki/codes/"
         }
       ]
     },
