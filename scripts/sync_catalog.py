@@ -80,6 +80,7 @@ def select_sites(queue, registry):
                 if "status" in row and row["status"] != "online"}
     selected = {domain_name(site["domain"]): site for site in registry
                 if site.get("status") == "online"
+                and site.get("monetization_track") != "short_term_socialbar"
                 and domain_name(site["domain"]) not in excluded | {"patchmanual.com"}}
     return [selected[key] for key in sorted(selected)]
 
@@ -183,16 +184,19 @@ def build_catalog(games, queue, registry, inspect=inspect_site):
     with concurrent.futures.ThreadPoolExecutor(max_workers=8) as executor:
         metadata = dict(zip(domains, executor.map(inspect, domains)))
     entries = []
+    online_game_count = published_game_count = 0
     for game in games:
         if game.get("sample") or game.get("status", "online") != "online":
             continue
+        online_game_count += 1
         slug = game["slug"]
         if not re.fullmatch(r"[a-z0-9]+(?:-[a-z0-9]+)*", slug):
             raise ValueError("Invalid game slug")
         url = HUB + "games/" + slug + "/"
         source = metadata["www.patchmanual.com"]
         if url not in source["locations"]:
-            raise ValueError("Game section is not in the published sitemap")
+            continue
+        published_game_count += 1
         links = [resource("Game guides", url)]
         for suffix, label in (("codes/", "Code checks"), ("overview/", "Start here")):
             if url + suffix in source["locations"]:
@@ -201,6 +205,8 @@ def build_catalog(games, queue, registry, inspect=inspect_site):
         entries.append({"name": public_text(game["name"]), "description": public_text(game["descriptions"]["en"]),
                         "updated": iso_date(game["updatedAt"]), "category": platform,
                         "publisher": "PatchManual", "url": url, "links": links})
+    if online_game_count > 0 and published_game_count == 0:
+        raise ValueError("Game section is not in the published sitemap")
     tools_url = HUB + "tools/"
     tool_links = [resource("Browse all tools", tools_url)] + [
         resource(label, tools_url + slug + "/") for label, slug in TOOLS

@@ -59,6 +59,18 @@ class CatalogTests(unittest.TestCase):
         self.assertEqual(sync.select_sites(self.queue, self.registry), self.registry[:1])
         self.assertEqual(len(self.catalog()['entries']), 3)
 
+    def test_short_term_socialbar_excluded_from_public_catalog(self):
+        self.registry[0]['monetization_track'] = 'long_term_adsense'
+        self.registry.append({'domain': 'stealananimepackguide.wiki', 'status': 'online',
+                              'monetization_track': 'short_term_socialbar'})
+        self.queue['sites'].append({'domain': 'stealananimepackguide.wiki', 'tier': 'S'})
+        self.assertEqual(sync.select_sites(self.queue, self.registry), self.registry[:1])
+        with mock.patch.object(sync, 'inspect_site', side_effect=self.inspect) as inspect:
+            catalog = sync.build_catalog(self.games, self.queue, self.registry, inspect)
+        self.assertNotIn(mock.call('stealananimepackguide.wiki'), inspect.call_args_list)
+        for content in sync.render_files(catalog).values():
+            self.assertNotIn('stealananimepackguide.wiki', content)
+
     def inspect_sitemaps(self, sources):
         def fetch(url):
             value = sources[url]
@@ -185,13 +197,39 @@ class CatalogTests(unittest.TestCase):
             with self.subTest(missing=missing['url']), self.assertRaises(ValueError):
                 sync.build_catalog(self.games, self.queue, self.registry, incomplete)
 
-    def test_sample_and_unpublished_games_excluded(self):
+    def test_sample_and_offline_games_excluded(self):
         for field in ({'sample': True}, {'status': 'offline'}):
             self.games[0].update(field)
             self.assertEqual(len(self.catalog()['entries']), 2)
             self.games[0] = {**self.games[0], 'sample': False, 'status': 'online'}
-        self.games[0]['slug'] = 'not-published'
-        with self.assertRaises(ValueError):
+
+    def test_individual_game_missing_from_sitemap_excluded(self):
+        expected = self.catalog()
+        self.games.insert(0, {**self.games[0], 'name': 'Hollow Knight', 'slug': 'hollow-knight',
+                              'status': 'online'})
+        catalog = self.catalog()
+        self.assertEqual(catalog, expected)
+        for content in sync.render_files(catalog).values():
+            self.assertNotIn('Hollow Knight', content)
+            self.assertNotIn('games/hollow-knight/', content)
+
+    def test_all_online_games_missing_from_sitemap_fails_closed(self):
+        self.games.append({**self.games[0], 'name': 'Hollow Knight', 'slug': 'hollow-knight',
+                           'status': 'online'})
+
+        def no_published_games(domain):
+            metadata = self.inspect(domain)
+            if domain == 'www.patchmanual.com':
+                metadata['locations'] = [url for url in metadata['locations'] if '/games/' not in url]
+                metadata['platforms'] = {}
+            return metadata
+
+        with self.assertRaisesRegex(ValueError, '^Game section is not in the published sitemap$'):
+            sync.build_catalog(self.games, self.queue, self.registry, no_published_games)
+
+    def test_invalid_unpublished_game_slug_rejected(self):
+        self.games.insert(0, {**self.games[0], 'slug': '../hollow-knight'})
+        with self.assertRaisesRegex(ValueError, '^Invalid game slug$'):
             self.catalog()
 
     def test_private_source_fields_not_serialized(self):
