@@ -2,7 +2,7 @@
   "schema_version": 1,
   "title": "Open Game Guides & Patch Directory",
   "url": "https://jjasnek-ops.github.io/",
-  "updated": "2026-12-30",
+  "updated": "2027-01-01",
   "featured_hub": {
     "name": "PatchManual",
     "url": "https://www.patchmanual.com/",
@@ -432,7 +432,7 @@
     {
       "name": "PatchManual Interactive Game Tools",
       "description": "Plan Blox Fruits mastery, compare Fisch catch profits and estimate Grow a Garden crop values with interactive calculators and editable assumptions.",
-      "updated": "2026-12-30",
+      "updated": "2026-12-31",
       "category": "Interactive Tools",
       "publisher": "PatchManual",
       "url": "https://www.patchmanual.com/tools/",
@@ -486,7 +486,7 @@
     {
       "name": "R.E.P.O.",
       "description": "Protect valuables, respond to monsters, choose useful upgrades and coordinate co-op extractions in semiwork’s physics horror game.",
-      "updated": "2026-12-11",
+      "updated": "2027-01-01",
       "category": "PC / Indie Guides",
       "publisher": "PatchManual",
       "url": "https://www.patchmanual.com/games/repo-game/",
@@ -1870,28 +1870,6 @@
         {
           "label": "Updates",
           "url": "https://www.pikmin4.site/updates/"
-        }
-      ]
-    },
-    {
-      "name": "Pixel Smash",
-      "description": "Pixel Smash codes, updates, controls, fighter packs, game modes and free reward guides for the Roblox platform fighter. Independent player wiki.",
-      "updated": "2026-12-25",
-      "category": "Roblox Guides",
-      "publisher": "Independent guide",
-      "url": "https://www.pixelsmashguide.wiki/",
-      "links": [
-        {
-          "label": "Visit guide hub",
-          "url": "https://www.pixelsmashguide.wiki/"
-        },
-        {
-          "label": "Code checks",
-          "url": "https://www.pixelsmashguide.wiki/codes/"
-        },
-        {
-          "label": "Updates",
-          "url": "https://www.pixelsmashguide.wiki/updates/"
         }
       ]
     },
